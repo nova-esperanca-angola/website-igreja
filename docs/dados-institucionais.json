@@ -3,6 +3,8 @@
   "instituicao": {
     "nome": "Igreja Missionária Nova Esperança",
     "sigla": "IMNE",
+    "denominacao": "Batista Nacional",
+    "afiliacao": "Convenção Batista Nacional (CBN - Brasil)",
     "fundacao": "2012-04-15",
     "lema": "Uma igreja viva, proclamando esperança e servindo à comunidade em amor",
     "referencia_biblica": "Jeremias 29:11 / Hebreus 6:19",
@@ -17,13 +19,15 @@
     ]
   },
   "declaracao_fe": {
-    "resumo": "Cremos nas verdades fundamentais do Evangelho de Cristo conforme reveladas na Bíblia Sagrada, expressas no Credo Apostólico e nas confissões reformadas históricas.",
+    "resumo": "Cremos nas verdades fundamentais do Evangelho e compartilhamos integralmente os princípios bíblicos e doutrinários da Convenção Batista Nacional (CBN - Brasil), com fidelidade às Escrituras, atuação dinâmica do Espírito Santo e ordenanças bíblicas batistas.",
     "doutrinas_centrais": [
       "Inspiração verbal e plenária e autoridade inerrante da Bíblia Sagrada",
       "Existência de um só Deus eterno em três pessoas: Pai, Filho e Espírito Santo",
       "Divindade e humanidade plena de Jesus Cristo, Sua morte expiatória e ressurreição corporal",
       "Salvação outorgada soberanamente pela graça mediante a fé somente em Cristo",
-      "Habitação regeneradora e santificadora do Espírito Santo no crente",
+      "Habitação do Espírito Santo, batismo no Espírito Santo e atualidade de todos os dons espirituais",
+      "Batismo bíblico por imersão para crentes e memorial da Ceia do Senhor",
+      "Autonomia da igreja local sob o senhorio de Cristo e cooperação fraterna voluntária",
       "A Igreja como corpo vivo de Cristo enviada ao mundo para adorar, pregar e servir"
     ]
   },

@@ -15,7 +15,7 @@
 
 ## 1. Visão Geral Institucional
 
-A **Igreja Missionária Nova Esperança (IMNE)** é uma comunidade cristã evangélica com sede em Luanda, capital de Angola. Fundada com a missão de proclamar o Evangelho de Jesus Cristo, promover o discipulado bíblico e servir à comunidade local por meio de ações práticas de amor cristão, acolhimento e transformação social.
+A **Igreja Missionária Nova Esperança (IMNE)** é uma comunidade cristã batista com sede em Luanda, capital de Angola. A igreja é **associada à Convenção Batista Nacional (CBN) no Brasil**, compartilhando dos mesmos princípios bíblicos, doutrinários e da mesma visão missionária. Fundada com a missão de proclamar o Evangelho de Jesus Cristo, promover o discipulado bíblico e servir à comunidade local por meio de ações práticas de amor cristão, acolhimento e transformação social.
 
 Além de suas atividades de culto e assistência espiritual, a IMNE é a mantenedora da **Escola Infantil Nova Esperança**, uma iniciativa socioeducacional comunitária voltada para o acolhimento, nutrição e educação de crianças na primeira infância em Luanda.
 
@@ -37,16 +37,21 @@ Ser uma igreja bíblica, relevante e missionária, reconhecida em Luanda pelo im
 
 ---
 
-## 2. Declaração de Fé e Confissão Doutrinária
+## 2. Declaração de Fé e Princípios Doutrinários
 
-A IMNE subscreve as verdades históricas da fé cristã expressas no Credo Apostólico e nas confissões reformadas históricas:
+A IMNE compartilha integralmente os princípios bíblicos e doutrinários da **Convenção Batista Nacional (CBN - Brasil)**, fundamentados na sã doutrina:
 
-1. **A Palavra de Deus:** Cremos na inspiração verbal e plenária da Bíblia Sagrada (Antigo e Novo Testamento), sendo ela a autoridade máxima e suficiente para toda a vida e conduta da igreja.
+1. **A Palavra de Deus:** Cremos na inspiração verbal e plenária da Bíblia Sagrada (Antigo e Novo Testamento), sendo ela a autoridade máxima e suficiente para toda a vida, conduta e doutrina da igreja.
 2. **A Trindade Divina:** Cremos em um só Deus vivo e verdadeiro, eternamente subsistente em três pessoas: o Pai, o Filho e o Espírito Santo, coiguais em poder, substância e glória.
 3. **A Pessoa e Obra de Jesus Cristo:** Cremos na plena divindade e perfeita humanidade de Jesus Cristo, Seu nascimento virginal, Sua vida sem pecado, Sua morte vicária e expiatória na cruz, Sua ressurreição corporal gloriosa, Sua ascensão aos céus e Seu retorno pessoal visível.
-4. **A Salvação pela Graça:** Cremos que a salvação é concedida soberanamente pela graça de Deus (*Sola Gratia*), somente mediante a fé em Jesus Cristo (*Sola Fide*), e não por obras méritos humanos.
-5. **O Espírito Santo e a Vida Cristã:** Cremos na habitação interior do Espírito Santo no crente, regenerando, santificando, capacitando com dons para a edificação da igreja e guiando em obediência.
-6. **A Igreja Local e Sua Missão:** Cremos que a igreja é o corpo de Cristo na Terra, reunida para adoração coletiva, proclamação da Palavra, celebração dos sacramentos (Batismo e Ceia do Senhor) e envio missionário.
+4. **A Salvação pela Graça:** Cremos que a salvação é concedida soberanamente pela graça de Deus (*Sola Gratia*), somente mediante a fé em Jesus Cristo (*Sola Fide*), e não por obras ou méritos humanos.
+5. **O Espírito Santo e a Vida Vitoriosa:** Cremos na pessoa do Espírito Santo, em Sua habitação no crente desde a conversão, no batismo no Espírito Santo como revestimento de poder para o testemunho e serviço, na atualidade de todos os dons espirituais concedidos à igreja e na necessidade de uma vida santa e cheia do Fruto do Espírito.
+6. **Princípios e Ordenanças Batistas:**
+   - **Batismo Bíblico:** Praticado exclusivamente por imersão total em água, em nome do Pai, do Filho e do Espírito Santo, como testemunho público da fé e da união do regenerado na morte e ressurreição de Cristo.
+   - **Ceia do Senhor:** Memorial solene do sacrifício de Cristo no Calvário, celebrado comunitariamente pela igreja com pão e cálice até que Ele venha.
+   - **Sacerdócio Universal de Todos os Crentes:** Todo discípulo regenerado tem livre acesso a Deus por meio de Jesus Cristo, o único Mediador.
+   - **Autonomia da Igreja Local:** Cada congregação local é autônoma em seu governo sob o senhorio de Cristo, mantendo cooperação fraterna voluntária com as igrejas irmãs da convenção.
+   - **Liberdade Religiosa e Separação Igreja-Estado:** Defesa da dignidade e liberdade de consciência de cada indivíduo para adorar a Deus.
 
 ---
 
