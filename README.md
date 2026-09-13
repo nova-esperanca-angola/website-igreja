@@ -1,2 +1,33 @@
-# website-igreja
-Site institucional da Igreja Missionária Nova Esperança em Luanda, Angola (PHP 8.2+ / Hostinger)
+# Portal Institucional — Igreja Missionária Nova Esperança (IMNE)
+
+Site institucional oficial da **Igreja Missionária Nova Esperança** sediada em Luanda, Angola. Desenvolvido em PHP 8.2+ para hospedagem no ambiente LiteSpeed/Apache da Hostinger, priorizando carregamento ultrarrápido, compatibilidade mobile-first e baixo consumo de dados móveis em redes 3G angolanas.
+
+---
+
+## 📌 Ciclo de Desenvolvimento (WDLC - Web Development Life Cycle)
+
+| Fase | Issue | Descrição | Status |
+| :---: | :---: | :--- | :---: |
+| **1** | [#1](https://github.com/nova-esperanca-angola/website-igreja/issues/1) | Levantamento de Requisitos e Identidade Institucional em Luanda | ✅ Concluído |
+| **2** | [#2](https://github.com/nova-esperanca-angola/website-igreja/issues/2) | Arquitetura da Informação e Estrutura de Rotas PHP (.htaccess) | ⏳ A Iniciar |
+| **3** | [#3](https://github.com/nova-esperanca-angola/website-igreja/issues/3) | Guia de Estilo Visual e Layout Mobile-First com Tailwind CSS | ⏳ A Iniciar |
+| **4** | [#4](https://github.com/nova-esperanca-angola/website-igreja/issues/4) | Produção de Textos Institucionais e Otimização de Imagens (WebP) | ⏳ A Iniciar |
+| **5** | [#5](https://github.com/nova-esperanca-angola/website-igreja/issues/5) | Implementação dos Templates Modulares em PHP 8.2+ | ⏳ A Iniciar |
+| **6** | [#6](https://github.com/nova-esperanca-angola/website-igreja/issues/6) | Testes de Performance em Rede Móvel 3G e Validação PHP 8.x | ⏳ A Iniciar |
+| **7** | [#7](https://github.com/nova-esperanca-angola/website-igreja/issues/7) | Setup de Deploy Automatizado no hPanel da Hostinger e SSL | ⏳ A Iniciar |
+
+---
+
+## 📖 Documentação da Fase 1
+
+- [Especificação de Requisitos e Identidade Institucional](docs/requisitos-institucionais.md)
+- [Base Canônica de Dados Institucionais (JSON)](docs/dados-institucionais.json)
+
+---
+
+## 🤝 Ecossistema Nova Esperança Angola
+
+Este repositório integra a tríade de soluções digitais da organização em Angola:
+1. **website-igreja** (Este repositório): Portal institucional da denominação mantenedora.
+2. [projeto-social-escola](https://github.com/nova-esperanca-angola/projeto-social-escola): Portal socioeducacional da Escola Infantil Nova Esperança.
+3. [diagnostico-educacional-luanda](https://github.com/nova-esperanca-angola/diagnostico-educacional-luanda): Observatório e pipeline de dados educacionais (Banco Mundial / UNESCO).

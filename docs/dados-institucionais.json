@@ -1,0 +1,234 @@
+{
+  "$schema": "./dados-institucionais.schema.json",
+  "instituicao": {
+    "nome": "Igreja Missionária Nova Esperança",
+    "sigla": "IMNE",
+    "fundacao": "2012-04-15",
+    "lema": "Uma igreja viva, proclamando esperança e servindo à comunidade em amor",
+    "referencia_biblica": "Jeremias 29:11 / Hebreus 6:19",
+    "visao": "Ser uma igreja bíblica, relevante e missionária, reconhecida em Luanda pelo impacto transformador na vida das famílias, pelo cuidado com os mais vulneráveis e pela formação de discípulos maduros e fiéis a Cristo.",
+    "missao": "Glorificar a Deus por meio da adoração sincera, pregação expositiva das Escrituras Sagradas, discipulado transformador e serviço integral ao próximo em Luanda e até aos confins da Terra.",
+    "valores": [
+      "Centralidade das Escrituras (Sola Scriptura)",
+      "Graça e Acolhimento Incondicional",
+      "Visão Missionária e Ação Social Integral",
+      "Comunhão e Discipulado Bíblico",
+      "Transparência e Mordomia Cristã"
+    ]
+  },
+  "declaracao_fe": {
+    "resumo": "Cremos nas verdades fundamentais do Evangelho de Cristo conforme reveladas na Bíblia Sagrada, expressas no Credo Apostólico e nas confissões reformadas históricas.",
+    "doutrinas_centrais": [
+      "Inspiração verbal e plenária e autoridade inerrante da Bíblia Sagrada",
+      "Existência de um só Deus eterno em três pessoas: Pai, Filho e Espírito Santo",
+      "Divindade e humanidade plena de Jesus Cristo, Sua morte expiatória e ressurreição corporal",
+      "Salvação outorgada soberanamente pela graça mediante a fé somente em Cristo",
+      "Habitação regeneradora e santificadora do Espírito Santo no crente",
+      "A Igreja como corpo vivo de Cristo enviada ao mundo para adorar, pregar e servir"
+    ]
+  },
+  "lideranca": [
+    {
+      "nome": "Pr. Mateus Kiala",
+      "cargo": "Pastor Titular",
+      "bio": "Graduado em Teologia Pastoral, com mais de 15 anos de ministério dedicado à proclamação expositiva e plantação de igrejas em Angola."
+    },
+    {
+      "nome": "Pr. Domingos Manuel",
+      "cargo": "Pastor Adjunto / Missões",
+      "bio": "Responsável pelo acompanhamento de pequenos grupos, ação evangelística externa e capacitação de líderes comunitários."
+    },
+    {
+      "nome": "Diác. Teresa Sebastião",
+      "cargo": "Líder da Diaconia e Ação Social",
+      "bio": "Coordenadora dos projetos de acolhimento emergencial, distribuição de alimentos e interlocução com a Escola Infantil Nova Esperança."
+    },
+    {
+      "nome": "Ir. Daniel Zola",
+      "cargo": "Líder do Ministério de Louvor",
+      "bio": "Músico e educador musical dedicado ao louvor cristocêntrico congregacional e treinamento técnico de jovens."
+    },
+    {
+      "nome": "Ir. Esperança Afonso",
+      "cargo": "Coordenadora da Escola Bíblica Infantil",
+      "bio": "Pedagoga e orientadora bíblica com atuação na formação espiritual de crianças e orientação de famílias."
+    },
+    {
+      "nome": "Ir. Paulo Ferreira",
+      "cargo": "Líder do Ministério de Juventude",
+      "bio": "Líder de jovens focado em discipulado universitário, mentoria vocacional e engajamento comunitário."
+    }
+  ],
+  "cultos": [
+    {
+      "dia_semana": "Domingo",
+      "horario_inicio": "08:30",
+      "horario_fim": "09:45",
+      "nome": "Escola Bíblica Dominical (EBD)",
+      "publico_alvo": "Todas as idades (classes infantil, juventude e adultos)",
+      "descricao": "Estudo sistemático e interativo das Sagradas Escrituras em classes apropriadas."
+    },
+    {
+      "dia_semana": "Domingo",
+      "horario_inicio": "10:00",
+      "horario_fim": "12:00",
+      "nome": "Culto de Celebração e Adoração",
+      "publico_alvo": "Geral e visitantes",
+      "descricao": "Reunião principal de celebração comunitária com louvor congregacional e pregação bíblica expositiva."
+    },
+    {
+      "dia_semana": "Quarta-feira",
+      "horario_inicio": "18:00",
+      "horario_fim": "19:30",
+      "nome": "Reunião de Oração e Intercessão",
+      "publico_alvo": "Membros e intercessores",
+      "descricao": "Momento solene de oração pela nação angolana, pelas famílias, enfermos e obra missionária."
+    },
+    {
+      "dia_semana": "Sexta-feira",
+      "horario_inicio": "18:00",
+      "horario_fim": "19:30",
+      "nome": "Estudo Bíblico e Doutrina",
+      "publico_alvo": "Membros e líderes",
+      "descricao": "Aprofundamento teológico e doutrinário para capacitação espiritual contínua."
+    },
+    {
+      "dia_semana": "Sábado",
+      "horario_inicio": "15:30",
+      "horario_fim": "17:30",
+      "nome": "Encontro da Juventude Nova Esperança",
+      "publico_alvo": "Adolescentes e jovens",
+      "descricao": "Louvor jovem, debates bíblicos, oficinas e integração social."
+    },
+    {
+      "dia_semana": "Última Sexta do Mês",
+      "horario_inicio": "21:00",
+      "horario_fim": "00:00",
+      "nome": "Vigília de Louvor e Clamor",
+      "publico_alvo": "Toda a congregação",
+      "descricao": "Vigília noturna de busca espiritual, intercessão e comunhão."
+    }
+  ],
+  "ministerios": [
+    {
+      "slug": "acao-social",
+      "nome": "Ação Social e Cuidado Comunitário",
+      "proposito": "Expressar o amor de Cristo mediante apoio assistencial e educacional às famílias vulneráveis de Luanda.",
+      "atividades": [
+        "Distribuição de cestas de alimentos e apoio emergencial",
+        "Apoio operacional e mantenedor à Escola Infantil Nova Esperança",
+        "Mutirões de saúde básica em parceria com voluntários"
+      ],
+      "lideranca_responsavel": "Diác. Teresa Sebastião"
+    },
+    {
+      "slug": "ensino-ebd",
+      "nome": "Ensino e Escola Bíblica Dominical",
+      "proposito": "Formar discípulos maduros e arraigados na Palavra de Deus.",
+      "atividades": [
+        "Classes dominicais por faixa etária",
+        "Curso preparatório para batismo e recepção de membros",
+        "Oficinas de capacitação de professores bíblicos"
+      ],
+      "lideranca_responsavel": "Ir. Esperança Afonso"
+    },
+    {
+      "slug": "louvor-adoracao",
+      "nome": "Louvor e Adoração Congregacional",
+      "proposito": "Conduzir a congregação em adoração cristocêntrica e profunda reverência.",
+      "atividades": [
+        "Ensaios musicais e preparação litúrgica semanal",
+        "Escolinha de música para adolescentes da comunidade",
+        "Formação técnica e espiritual de instrumentistas e vocalistas"
+      ],
+      "lideranca_responsavel": "Ir. Daniel Zola"
+    },
+    {
+      "slug": "juventude",
+      "nome": "Juventude Nova Esperança",
+      "proposito": "Mobilizar a juventude para testemunhar Cristo na sociedade, escolas e universidades.",
+      "atividades": [
+        "Reuniões temáticas aos sábados",
+        "Ações evangelísticas em praças e bairros",
+        "Acampamentos e conferências anuais de jovens"
+      ],
+      "lideranca_responsavel": "Ir. Paulo Ferreira"
+    },
+    {
+      "slug": "diaconia",
+      "nome": "Diaconia e Recepção",
+      "proposito": "Garantir o acolhimento fraterno e o suporte logístico nas reuniões da igreja.",
+      "atividades": [
+        "Equipe de boas-vindas e orientação aos visitantes",
+        "Apoio prático aos idosos e pessoas com deficiência física",
+        "Organização da mesa da Santa Ceia e materiais de culto"
+      ],
+      "lideranca_responsavel": "Diác. Teresa Sebastião"
+    }
+  ],
+  "localizacao": {
+    "pais": "Angola",
+    "provincia": "Luanda",
+    "municipio": "Cazenga",
+    "bairro": "Bairro da Esperança / Tala Hady",
+    "rua": "Rua da Missão, Lote 42",
+    "referencia": "Próximo à antiga Parada de Táxis do Tala Hady, a 300m da Escola Primária nº 1045",
+    "coordenadas": {
+      "latitude": -8.825,
+      "longitude": 13.2985
+    },
+    "links_mapa": {
+      "google_maps": "https://maps.google.com/?q=-8.825000,13.298500",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=-8.825000&mlon=13.298500#map=17/-8.825000/13.298500"
+    }
+  },
+  "contato": {
+    "telefone_principal": "+244 222 710 890",
+    "whatsapp": "+244 923 456 789",
+    "email": "secretaria@novaesperanca.ao",
+    "email_pastoral": "pastoral@novaesperanca.ao",
+    "email_missoes": "missoes@novaesperanca.ao",
+    "redes_sociais": {
+      "facebook": "https://facebook.com/imne.angola",
+      "instagram": "https://instagram.com/imne_luanda",
+      "youtube": "https://youtube.com/@imneluanda"
+    }
+  },
+  "publicos_alvo": {
+    "primario": {
+      "segmento": "Membros e comunidade local em Luanda",
+      "dispositivos_predominantes": "Smartphones móveis Android (3G)",
+      "prioridades": [
+        "Consulta imediata a horários de cultos",
+        "Trajetos de candongueiro/táxi e pontos de referência locais",
+        "Contato pastoral direto via WhatsApp",
+        "Engajamento em ministérios locais"
+      ]
+    },
+    "secundario": {
+      "segmento": "Parceiros missionários, doadores e diáspora angolana",
+      "dispositivos_predominantes": "Desktop, laptops e tablets",
+      "prioridades": [
+        "Validação da confissão de fé e transparência institucional",
+        "Informações de apoio e apadrinhamento para a Escola Infantil",
+        "Canais para doações e envio de ofertas missionárias"
+      ]
+    }
+  },
+  "projetos_vinculados": [
+    {
+      "nome": "Escola Infantil Nova Esperança",
+      "tipo": "Projeto Socioeducacional e Creche Comunitária",
+      "descricao": "Iniciativa mantida pela IMNE voltada ao desenvolvimento integral, nutrição e pré-escola para crianças vulneráveis no Cazenga.",
+      "url_portal": "https://escola.novaesperanca.ao",
+      "repositorio": "nova-esperanca-angola/projeto-social-escola"
+    },
+    {
+      "nome": "Diagnóstico Educacional de Luanda",
+      "tipo": "Observatório de Indicadores Estatísticos",
+      "descricao": "Monitoramento de séries temporais de educação infantil em Angola com dados oficiais do Banco Mundial e UNESCO.",
+      "url_portal": "https://diagnostico.novaesperanca.ao",
+      "repositorio": "nova-esperanca-angola/diagnostico-educacional-luanda"
+    }
+  ]
+}
