@@ -128,8 +128,8 @@ Todos os encontros presenciais ocorrem no templo sede da igreja em Luanda:
 
 Para atender tanto à congregação local quanto a parceiros no exterior, os canais de contato utilizam a padronização oficial de telefonia de Angola (+244):
 
-- **Telefone Fixo / Secretaria:** `+244 222 710 890`
-- **WhatsApp Oficial Institucional:** `+244 923 456 789` (Atendimento pastoral e informações)
+- **Telefone Principal:** `+244 930 561 688`
+- **WhatsApp Oficial Institucional:** `+244 930 561 688` (Atendimento pastoral e informações)
 - **E-mail Institucional Geral:** `secretaria@novaesperanca.ao`
 - **E-mail Pastoral:** `salvadoradao@hotmail.com` (Pr. Salvador Adão)
 - **E-mail de Missões e Parcerias Internacionais:** `missoes@novaesperanca.ao`
