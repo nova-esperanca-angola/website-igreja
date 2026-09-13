@@ -35,32 +35,7 @@
     {
       "nome": "Pr. Salvador Adão",
       "cargo": "Pastor Titular",
-      "bio": "Graduado em Teologia Pastoral, com mais de 15 anos de ministério dedicado à proclamação expositiva e plantação de igrejas em Angola."
-    },
-    {
-      "nome": "Pr. Domingos Manuel",
-      "cargo": "Pastor Adjunto / Missões",
-      "bio": "Responsável pelo acompanhamento de pequenos grupos, ação evangelística externa e capacitação de líderes comunitários."
-    },
-    {
-      "nome": "Diác. Teresa Sebastião",
-      "cargo": "Líder da Diaconia e Ação Social",
-      "bio": "Coordenadora dos projetos de acolhimento emergencial, distribuição de alimentos e interlocução com a Escola Infantil Nova Esperança."
-    },
-    {
-      "nome": "Ir. Daniel Zola",
-      "cargo": "Líder do Ministério de Louvor",
-      "bio": "Músico e educador musical dedicado ao louvor cristocêntrico congregacional e treinamento técnico de jovens."
-    },
-    {
-      "nome": "Ir. Esperança Afonso",
-      "cargo": "Coordenadora da Escola Bíblica Infantil",
-      "bio": "Pedagoga e orientadora bíblica com atuação na formação espiritual de crianças e orientação de famílias."
-    },
-    {
-      "nome": "Ir. Paulo Ferreira",
-      "cargo": "Líder do Ministério de Juventude",
-      "bio": "Líder de jovens focado em discipulado universitário, mentoria vocacional e engajamento comunitário."
+      "bio": "Graduado em Teologia Pastoral, com ministério dedicado à proclamação expositiva, plantação de igrejas e cuidado comunitário em Angola."
     }
   ],
   "cultos": [
@@ -123,7 +98,7 @@
         "Apoio operacional e mantenedor à Escola Infantil Nova Esperança",
         "Mutirões de saúde básica em parceria com voluntários"
       ],
-      "lideranca_responsavel": "Diác. Teresa Sebastião"
+      "lideranca_responsavel": "Supervisão Pastoral / Equipe de Ação Social"
     },
     {
       "slug": "ensino-ebd",
@@ -134,7 +109,7 @@
         "Curso preparatório para batismo e recepção de membros",
         "Oficinas de capacitação de professores bíblicos"
       ],
-      "lideranca_responsavel": "Ir. Esperança Afonso"
+      "lideranca_responsavel": "Supervisão Pastoral / Professores Voluntários"
     },
     {
       "slug": "louvor-adoracao",
@@ -145,7 +120,7 @@
         "Escolinha de música para adolescentes da comunidade",
         "Formação técnica e espiritual de instrumentistas e vocalistas"
       ],
-      "lideranca_responsavel": "Ir. Daniel Zola"
+      "lideranca_responsavel": "Supervisão Pastoral / Grupo de Louvor"
     },
     {
       "slug": "juventude",
@@ -156,7 +131,7 @@
         "Ações evangelísticas em praças e bairros",
         "Acampamentos e conferências anuais de jovens"
       ],
-      "lideranca_responsavel": "Ir. Paulo Ferreira"
+      "lideranca_responsavel": "Supervisão Pastoral / Líderes Jovens"
     },
     {
       "slug": "diaconia",
@@ -167,7 +142,7 @@
         "Apoio prático aos idosos e pessoas com deficiência física",
         "Organização da mesa da Santa Ceia e materiais de culto"
       ],
-      "lideranca_responsavel": "Diác. Teresa Sebastião"
+      "lideranca_responsavel": "Supervisão Pastoral / Corpo Diaconal"
     }
   ],
   "localizacao": {

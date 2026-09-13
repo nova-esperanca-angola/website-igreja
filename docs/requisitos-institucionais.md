@@ -55,22 +55,17 @@ A IMNE compartilha integralmente os princípios bíblicos e doutrinários da **C
 
 ---
 
-## 3. Liderança Pastoral e Equipe Ministerial
+## 3. Liderança Pastoral
 
 | Nome | Função / Cargo | Atribuições Principais |
 | :--- | :--- | :--- |
 | **Pr. Salvador Adão** | Pastor Titular | Pregação, direção geral, ensino bíblico e aconselhamento pastoral |
-| **Pr. Domingos Manuel** | Pastor Adjunto / Missões | Coordenação de pequenos grupos e projetos missionários locais |
-| **Diác. Teresa Sebastião** | Líder da Diaconia e Ação Social | Assistência a famílias vulneráveis e articulação com a Escola Infantil |
-| **Ir. Daniel Zola** | Líder do Ministério de Louvor | Condução da adoração musical e formação técnica do grupo de louvor |
-| **Ir. Esperança Afonso** | Coordenadora da Escola Bíblica Infantil | Educação cristã para crianças e formação pedagógica de professores voluntários |
-| **Ir. Paulo Ferreira** | Líder do Ministério de Juventude | Discipulado e encontros para adolescentes e jovens adultos |
 
 ---
 
 ## 4. Programação Semanal de Cultos e Atividades
 
-Todos os encontros presenciais ocorrem no templo sede da igreja em Luanda:
+Todos os encontros presenciais ocorrem no templo sede da igreja no Bairro Kifangondo:
 
 | Dia da Semana | Horário | Nome da Atividade | Público / Descrição |
 | :--- | :--- | :--- | :--- |
