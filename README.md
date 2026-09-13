@@ -1,6 +1,6 @@
 # Portal Institucional — Igreja Missionária Nova Esperança (IMNE)
 
-Site institucional oficial da **Igreja Missionária Nova Esperança** sediada em Luanda, Angola. Desenvolvido em PHP 8.2+ para hospedagem no ambiente LiteSpeed/Apache da Hostinger, priorizando carregamento ultrarrápido, compatibilidade mobile-first e baixo consumo de dados móveis em redes 3G angolanas.
+Site institucional oficial da **Igreja Missionária Nova Esperança** sediada no Bairro Kifangondo, Província de Ícolo e Bengo, Angola. Desenvolvido em PHP 8.2+ para hospedagem no ambiente LiteSpeed/Apache da Hostinger, priorizando carregamento ultrarrápido, compatibilidade mobile-first e baixo consumo de dados móveis em redes 3G angolanas.
 
 ---
 

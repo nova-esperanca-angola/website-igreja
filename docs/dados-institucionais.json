@@ -172,18 +172,18 @@
   ],
   "localizacao": {
     "pais": "Angola",
-    "provincia": "Luanda",
-    "municipio": "Cazenga",
-    "bairro": "Bairro da Esperança / Tala Hady",
-    "rua": "Rua da Missão, Lote 42",
-    "referencia": "Próximo à antiga Parada de Táxis do Tala Hady, a 300m da Escola Primária nº 1045",
+    "provincia": "Ícolo e Bengo",
+    "municipio": "Ícolo e Bengo",
+    "bairro": "Kifangondo",
+    "rua": "Bairro Kifangondo",
+    "referencia": "Bairro Kifangondo (Igreja e Escola Infantil no mesmo bairro), próximo ao entroncamento viário de Kifangondo / Rio Bengo",
     "coordenadas": {
-      "latitude": -8.825,
-      "longitude": 13.2985
+      "latitude": -8.761,
+      "longitude": 13.415
     },
     "links_mapa": {
-      "google_maps": "https://maps.google.com/?q=-8.825000,13.298500",
-      "openstreetmap": "https://www.openstreetmap.org/?mlat=-8.825000&mlon=13.298500#map=17/-8.825000/13.298500"
+      "google_maps": "https://maps.google.com/?q=-8.761000,13.415000",
+      "openstreetmap": "https://www.openstreetmap.org/?mlat=-8.761000&mlon=13.415000#map=17/-8.761000/13.415000"
     }
   },
   "contato": {
@@ -200,7 +200,7 @@
   },
   "publicos_alvo": {
     "primario": {
-      "segmento": "Membros e comunidade local em Luanda",
+      "segmento": "Membros e comunidade local no Bairro Kifangondo (Ícolo e Bengo)",
       "dispositivos_predominantes": "Smartphones móveis Android (3G)",
       "prioridades": [
         "Consulta imediata a horários de cultos",
@@ -223,7 +223,7 @@
     {
       "nome": "Escola Infantil Nova Esperança",
       "tipo": "Projeto Socioeducacional e Creche Comunitária",
-      "descricao": "Iniciativa mantida pela IMNE voltada ao desenvolvimento integral, nutrição e pré-escola para crianças vulneráveis no Cazenga.",
+      "descricao": "Iniciativa mantida pela IMNE voltada ao desenvolvimento integral, nutrição e pré-escola para crianças vulneráveis, situada no mesmo bairro (Kifangondo).",
       "url_portal": "https://escola.novaesperanca.ao",
       "repositorio": "nova-esperanca-angola/projeto-social-escola"
     },

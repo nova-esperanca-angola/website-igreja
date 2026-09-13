@@ -107,23 +107,23 @@ Todos os encontros presenciais ocorrem no templo sede da igreja em Luanda:
 
 ---
 
-## 6. Localização Física, Acessibilidade e Trajeto em Luanda
+## 6. Localização Física, Acessibilidade e Trajeto
 
 ### 6.1 Dados de Endereçamento
 - **País:** Angola
-- **Província:** Luanda
-- **Município:** Cazenga / Luanda Norte
-- **Bairro:** Bairro da Esperança / Tala Hady
-- **Rua:** Rua da Missão, Lote 42
-- **Ponto de Referência Local:** Próximo à antiga Parada de Táxis do Tala Hady, a 300 metros da Escola Pública Primária nº 1045.
+- **Província:** Ícolo e Bengo
+- **Município / Região:** Ícolo e Bengo
+- **Bairro:** Kifangondo (*a Igreja e a Escola Infantil Nova Esperança estão situadas no mesmo bairro*)
+- **Rua / Endereço:** Bairro Kifangondo
+- **Ponto de Referência Local:** Bairro Kifangondo, próximo ao eixo rodoviário de Kifangondo (entroncamento Luanda – Cacuaco – Bengo / proximidades do Rio Bengo).
 - **Coordenadas Geográficas:**  
-  - Latitude: `-8.825000`  
-  - Longitude: `13.298500`
+  - Latitude: `-8.761000`  
+  - Longitude: `13.415000`
 
 ### 6.2 Orientações de Trajeto para Membros e Visitantes
 - **Transporte Público (Candongueiros / Táxis Azuis e Brancos):**
-  - A partir de São Paulo / Mutamba: Apanhar o táxi com destino ao Tala Hady ou Estrada de Catete e descer na Parada da Missão.
-  - A partir de Viana: Seguir pela Avenida Deolinda Rodrigues até o entroncamento do Cazenga e apanhar a linha local para a Rua da Missão.
+  - A partir de Luanda / São Paulo / Cacuaco: Apanhar táxi/candongueiro na rota Cacuaco – Kifangondo e descer na parada principal de Kifangondo.
+  - A partir de Viana / Estrada de Catete: Seguir pela via de contorno e ligação interprovincial até o entroncamento de Kifangondo.
 - **Integração Digital:**
   - Link direto para rotas no **Google Maps** e **OpenStreetMap** configurado para abrir diretamente no aplicativo do celular, evitando carregamentos lentos de iframes pesados em conexões 3G.
 
@@ -147,8 +147,8 @@ Para atender tanto à congregação local quanto a parceiros no exterior, os can
 
 ## 8. Definição e Mapeamento dos Públicos-Alvo
 
-### 8.1 Público-Alvo Primário: Comunidade Local em Luanda
-- **Perfil:** Membros da igreja, famílias vizinhas do bairro no Cazenga e regiões metropolitanas de Luanda, jovens e estudantes.
+### 8.1 Público-Alvo Primário: Comunidade Local em Kifangondo e Região
+- **Perfil:** Membros da igreja, famílias vizinhas do Bairro Kifangondo (Ícolo e Bengo / Grande Luanda), jovens e estudantes.
 - **Necessidades no Portal:**
   - Consulta rápida a horários de cultos e estudos semanais.
   - Como chegar à igreja (orientações de táxi/candongueiro e mapas leves).
@@ -170,7 +170,7 @@ Para atender tanto à congregação local quanto a parceiros no exterior, os can
 
 | Projeto Vinculado | Repositório / Portal | Descrição da Relação Institucional |
 | :--- | :--- | :--- |
-| **Escola Infantil Nova Esperança** | `nova-esperanca-angola/projeto-social-escola` | Braço socioeducacional oficial mantido pela IMNE para atendimento integral de crianças de 2 a 5 anos no Cazenga. O site da igreja conterá banner de destaque e link direto para captação de padrinhos. |
+| **Escola Infantil Nova Esperança** | `nova-esperanca-angola/projeto-social-escola` | Braço socioeducacional oficial mantido pela IMNE para atendimento integral de crianças de 2 a 5 anos, situada no mesmo bairro (Kifangondo). O site da igreja conterá banner de destaque e link direto para captação de padrinhos. |
 | **Observatório do Diagnóstico Educacional de Luanda** | `nova-esperanca-angola/diagnostico-educacional-luanda` | Pesquisa de indicadores oficiais (Banco Mundial / UNESCO) mantida pela equipe técnica da igreja para fundamentar projetos sociais comunitários. |
 
 ---
