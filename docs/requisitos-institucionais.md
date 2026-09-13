@@ -54,7 +54,7 @@ A IMNE subscreve as verdades históricas da fé cristã expressas no Credo Apost
 
 | Nome | Função / Cargo | Atribuições Principais |
 | :--- | :--- | :--- |
-| **Pr. Mateus Kiala** | Pastor Titular | Pregação, direção geral, ensino bíblico e aconselhamento pastoral |
+| **Pr. Salvador Adão** | Pastor Titular | Pregação, direção geral, ensino bíblico e aconselhamento pastoral |
 | **Pr. Domingos Manuel** | Pastor Adjunto / Missões | Coordenação de pequenos grupos e projetos missionários locais |
 | **Diác. Teresa Sebastião** | Líder da Diaconia e Ação Social | Assistência a famílias vulneráveis e articulação com a Escola Infantil |
 | **Ir. Daniel Zola** | Líder do Ministério de Louvor | Condução da adoração musical e formação técnica do grupo de louvor |
@@ -131,7 +131,7 @@ Para atender tanto à congregação local quanto a parceiros no exterior, os can
 - **Telefone Fixo / Secretaria:** `+244 222 710 890`
 - **WhatsApp Oficial Institucional:** `+244 923 456 789` (Atendimento pastoral e informações)
 - **E-mail Institucional Geral:** `secretaria@novaesperanca.ao`
-- **E-mail Pastoral:** `pastoral@novaesperanca.ao`
+- **E-mail Pastoral:** `salvadoradao@hotmail.com` (Pr. Salvador Adão)
 - **E-mail de Missões e Parcerias Internacionais:** `missoes@novaesperanca.ao`
 - **Redes Sociais:**
   - Facebook: `facebook.com/imne.angola`
