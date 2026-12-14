@@ -1,0 +1,26 @@
+# ==============================================================================
+# Portal Institucional IMNE — Proteção de Raiz e Encaminhamento para public/
+# Cenário Hostinger (public_html/) com deploy direto do repositório via Git
+# ==============================================================================
+
+Options -Indexes -MultiViews
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+
+    # 1. Preserva desafios ACME (.well-known/) para emissão de certificado SSL (Fase 7)
+    RewriteRule ^\.well-known/ - [L]
+
+    # 2. Bloqueia acesso direto a diretórios privados da aplicação e documentação interna
+    RewriteRule ^(src|docs|tests|vendor)(/|$) - [F,L,NC]
+
+    # 3. Bloqueia acesso a arquivos ocultos (.git, .env, .htaccess, etc.)
+    RewriteRule (?:^|/)\. - [F,L]
+
+    # 4. Bloqueia acesso a arquivos de configuração e metadados do projeto
+    RewriteRule ^(composer\.json|composer\.lock|phpunit\.xml\.dist|README\.md)$ - [F,L,NC]
+
+    # 5. Encaminha todas as demais requisições web de forma transparente para public/
+    RewriteCond %{REQUEST_URI} !^/public/
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

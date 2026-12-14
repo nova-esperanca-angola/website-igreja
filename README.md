@@ -9,7 +9,7 @@ Site institucional oficial da **Igreja Missionária Nova Esperança** sediada no
 | Fase | Issue | Descrição | Status |
 | :---: | :---: | :--- | :---: |
 | **1** | [#1](https://github.com/nova-esperanca-angola/website-igreja/issues/1) | Levantamento de Requisitos e Identidade Institucional em Luanda | ✅ Concluído |
-| **2** | [#2](https://github.com/nova-esperanca-angola/website-igreja/issues/2) | Arquitetura da Informação e Estrutura de Rotas PHP (.htaccess) | ⏳ A Iniciar |
+| **2** | [#2](https://github.com/nova-esperanca-angola/website-igreja/issues/2) | Arquitetura da Informação e Estrutura de Rotas PHP (.htaccess) | ✅ Concluído |
 | **3** | [#3](https://github.com/nova-esperanca-angola/website-igreja/issues/3) | Guia de Estilo Visual e Layout Mobile-First com Tailwind CSS | ⏳ A Iniciar |
 | **4** | [#4](https://github.com/nova-esperanca-angola/website-igreja/issues/4) | Produção de Textos Institucionais e Otimização de Imagens (WebP) | ⏳ A Iniciar |
 | **5** | [#5](https://github.com/nova-esperanca-angola/website-igreja/issues/5) | Implementação dos Templates Modulares em PHP 8.2+ | ⏳ A Iniciar |
@@ -18,10 +18,30 @@ Site institucional oficial da **Igreja Missionária Nova Esperança** sediada no
 
 ---
 
-## 📖 Documentação da Fase 1
+## 📖 Documentação do Projeto
 
+### Fase 1 — Levantamento de Requisitos
 - [Especificação de Requisitos e Identidade Institucional](docs/requisitos-institucionais.md)
 - [Base Canônica de Dados Institucionais (JSON)](docs/dados-institucionais.json)
+
+### Fase 2 — Arquitetura da Informação e Rotas PHP
+- [Arquitetura da Informação, Sitemap e Estrutura de Rotas PHP (.htaccess)](docs/arquitetura-informacao.md)
+- [Catálogo Canônico de Rotas](src/Config/routes.php)
+
+---
+
+## 🚀 Execução Local e Testes (PHP 8.2+)
+
+```bash
+# Instalar dependências de desenvolvimento (PHPUnit)
+composer install
+
+# Executar suíte de testes automatizados
+composer test
+
+# Iniciar servidor local de desenvolvimento (http://127.0.0.1:8080)
+composer serve
+```
 
 ---
 

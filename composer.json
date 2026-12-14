@@ -1,0 +1,29 @@
+{
+    "name": "nova-esperanca-angola/website-igreja",
+    "description": "Portal institucional oficial da Igreja Missionaria Nova Esperanca (IMNE) — Kifangondo, Icolo e Bengo, Angola.",
+    "type": "project",
+    "license": "proprietary",
+    "require": {
+        "php": "^8.2"
+    },
+    "require-dev": {
+        "phpunit/phpunit": "^11.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "Imne\\Website\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Imne\\Website\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit",
+        "serve": "php -S 127.0.0.1:8080 -t public public/index.php"
+    },
+    "config": {
+        "sort-packages": true
+    }
+}
