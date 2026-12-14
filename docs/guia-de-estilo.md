@@ -210,7 +210,7 @@ Smartphone (empilhado)              Desktop (3 colunas) — fundo tinta-900
 │ Onde estamos               │      │ lema · CBN     │ Ícolo e Bengo  │ secretaria@…   │
 │ Kifangondo · Ver no mapa   │      │                │ Ver no mapa    │ [WhatsApp]     │
 │ Fale connosco              │      ├────────────────┴────────────────┴────────────────┤
-│ +244 930 561 688 · e-mail  │      │ © 2026 Igreja Missionária Nova Esperança (IMNE)  │
+│ +244 930 561 688           │      │ © 2026 Igreja Missionária Nova Esperança (IMNE)  │
 │ [ Conversar no WhatsApp ]  │      └──────────────────────────────────────────────────┘
 │ © 2026 IMNE                │
 └────────────────────────────┘

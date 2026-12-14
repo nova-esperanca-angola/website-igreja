@@ -70,7 +70,7 @@ Fonte única da verdade em código: [`src/Config/routes.php`](../src/Config/rout
 | `/contribuir` | `GET`, `HEAD` | `contribuir` | `Contribuir \| IMNE` | `pages/contribuir.php` | Sim | Primário + Secundário |
 | `/contato` | `GET`, `HEAD` | `contato` | `Contato e Localização \| IMNE` | `pages/contato.php` | Sim | Primário + Secundário |
 
-> **Nota sobre `POST /contato`:** O endpoint de submissão do formulário com validação CSRF e envio SMTP autenticado será adicionado na **Fase 5 (Issue #5)**. Até lá, qualquer método HTTP diferente de `GET`/`HEAD` sobre rotas válidas retorna `405 Method Not Allowed` com o cabeçalho `Allow: GET, HEAD`.
+> **Nota sobre `POST /contato`:** O formulário com validação CSRF previsto para a **Fase 5 (Issue #5)** dependia de envio SMTP para um e-mail da igreja; como a igreja não tem e-mail, o destino das mensagens (por exemplo, encaminhamento para WhatsApp) deve ser redefinido nessa fase. Até lá, qualquer método HTTP diferente de `GET`/`HEAD` sobre rotas válidas retorna `405 Method Not Allowed` com o cabeçalho `Allow: GET, HEAD`.
 
 ---
 
@@ -85,8 +85,8 @@ Esta estrutura serve de insumo direto para o Style Guide/Wireframes (Fase 3), Pr
 | **`/cultos`** | Grade semanal completa (Domingo EBD 08:30, Culto 10:00, Quarta 18:00, Sexta 18:00, Sábado Juventude 15:30, Última Sexta Vigília 21:00); Endereço em Kifangondo; Orientações de candongueiro/táxi; Links leves para Google Maps e OpenStreetMap (sem iframe pesado). | `Abrir Rota no Google Maps`, `Abrir no OpenStreetMap`, `Tirar Dúvidas no WhatsApp`. |
 | **`/ministerios`** | Cards dos 5 ministérios ativos (Ação Social, Ensino/EBD, Louvor e Adoração, Juventude Nova Esperança, Diaconia e Recepção) com propósito e atividades. | `Quero Servir / Participar` (`/contato`), `Apoiar a Escola Infantil` (`/escola-infantil`). |
 | **`/escola-infantil`** | Apresentação resumida da Escola Infantil Nova Esperança no Bairro Kifangondo (atendimento integral de 2 a 5 anos); Relação institucional como mantenedora; Referência ao Observatório do Diagnóstico Educacional de Luanda. | **CTA Principal Externo:** `Acessar Portal da Escola Infantil` (`https://escola.novaesperanca.ao`), `Apoiar Financeiramente` (`/contribuir`). |
-| **`/contribuir`** | Princípio bíblico de mordomia e transparência; Orientações para Dízimos e Ofertas locais; Canal dedicado para Parcerias Missionárias Internacionais e diáspora (`missoes@novaesperanca.ao`). | `Falar com a Secretaria / Missões` (`/contato`), `Conhecer a Escola Infantil` (`/escola-infantil`). |
-| **`/contato`** | Formulário de contato e pedido de oração (implementação SMTP/CSRF na Fase 5); Telefone/WhatsApp `+244 930 561 688`; E-mails oficiais (`secretaria@novaesperanca.ao`, `salvadoradao@hotmail.com`, `missoes@novaesperanca.ao`); Redes sociais e links de localização. | `Enviar Mensagem`, `Abrir WhatsApp`, `Ver Localização`. |
+| **`/contribuir`** | Princípio bíblico de mordomia e transparência; Orientações para Dízimos e Ofertas locais; Canal dedicado para Parcerias Missionárias Internacionais e diáspora (WhatsApp `+244 930 561 688`). | `Falar com a Secretaria / Missões` (`/contato`), `Conhecer a Escola Infantil` (`/escola-infantil`). |
+| **`/contato`** | Telefone/WhatsApp `+244 930 561 688` (a igreja não tem e-mail); Redes sociais e links de localização. | `Abrir WhatsApp`, `Ver Localização`. |
 
 ---
 
@@ -99,7 +99,7 @@ Esta estrutura serve de insumo direto para o Style Guide/Wireframes (Fase 3), Pr
 
 ### 4.2 Público Secundário — Parceiros Missionários e Diáspora (Desktop / Banda Larga)
 - **Fluxo 4 (Validação institucional e doutrinária):** `/` → `/sobre` → `/escola-infantil` → `https://escola.novaesperanca.ao`.
-- **Fluxo 5 (Apoio missionário):** `/` → `/contribuir` → `/contato` (`missoes@novaesperanca.ao`).
+- **Fluxo 5 (Apoio missionário):** `/` → `/contribuir` → `/contato` (WhatsApp `+244 930 561 688`).
 
 ---
 
@@ -109,12 +109,14 @@ Esta estrutura serve de insumo direto para o Style Guide/Wireframes (Fase 3), Pr
 website-igreja/
 ├── .htaccess                     # Proteção de diretórios privados + forwarding para public/ (Hostinger public_html)
 ├── .gitignore                    # Exclusão de vendor/, cache PHPUnit, .env e logs
+├── bin/otimizar-imagens.php      # [Fase 4] Conversão das fotografias para WebP ≤ 80 KB
 ├── composer.json                 # Autoload PSR-4 (Imne\Website\ -> src/) e PHPUnit (require-dev)
 ├── package.json                  # [Fase 3] Tailwind CSS v4 CLI (apenas build de desenvolvimento)
 ├── phpunit.xml.dist              # Configuração da suíte de testes automatizados
 ├── docs/
 │   ├── arquitetura-informacao.md # [Fase 2] Este documento
 │   ├── guia-de-estilo.md         # [Fase 3] Paleta, tipografia, componentes e wireframes
+│   ├── conteudo-institucional.md # [Fase 4] Textos, norma ortográfica e fotografias
 │   ├── design/                   # [Fase 3] Wireframes de alta fidelidade e logotipo de referência
 │   ├── dados-institucionais.json # [Fase 1] Base canônica de dados em JSON
 │   └── requisitos-institucionais.md
@@ -123,8 +125,12 @@ website-igreja/
 │   ├── index.php                 # Front Controller (bootstrap + dispatch + resposta HTTP)
 │   └── assets/                   # Assets estáticos públicos
 │       ├── css/app.css           # [Fase 3] CSS Tailwind compilado e minificado (versionado)
-│       └── img/logo-imne.svg     # [Fase 3] Emblema web / favicon
-├── resources/css/app.css         # [Fase 3] Fonte Tailwind: tokens de design e componentes base
+│       └── img/
+│           ├── logo-imne.svg     # [Fase 3] Emblema web / favicon
+│           └── fotos/            # [Fase 4] Fotografias WebP 480w/960w
+├── resources/
+│   ├── css/app.css               # [Fase 3] Fonte Tailwind: tokens de design e componentes base
+│   └── imagens/manifesto.json    # [Fase 4] Recortes, desfoque, alt e legendas das fotografias
 ├── src/
 │   ├── Config/
 │   │   ├── app.php               # Metadados institucionais, timezone (Africa/Luanda) e caminhos
@@ -139,6 +145,7 @@ website-igreja/
 │   └── Views/
 │       ├── layouts/base.php      # Layout base mobile-first (cabeçalho, menu, rodapé) — Fase 3
 │       ├── errors/               # Templates de erro HTTP (404.php, 405.php)
+│       ├── partials/foto.php     # [Fase 4] Fotografia responsiva (srcset, lazy, alt)
 │       └── pages/                # Views das 7 rotas institucionais
 └── tests/
     ├── Unit/                     # Testes de rotas, Request e Router
@@ -156,7 +163,7 @@ A aplicação utiliza o padrão **Front Controller** (`public/index.php`) combin
    - Pensado para o cenário comum de Git Deploy da Hostinger apontando diretamente para `public_html/`.
    - Desabilita `Indexes` e `MultiViews`.
    - Mantém `/.well-known/` acessível para renovação automática de SSL (Let's Encrypt — Fase 7).
-   - Bloqueia com `403 Forbidden` qualquer acesso direto a `src/`, `docs/`, `tests/`, `vendor/`, `resources/`, `node_modules/`, arquivos ocultos (`.git`, `.env`) e metadados (`composer.json`, `composer.lock`, `package.json`, `package-lock.json`, `phpunit.xml.dist`, `README.md`).
+   - Bloqueia com `403 Forbidden` qualquer acesso direto a `src/`, `docs/`, `tests/`, `vendor/`, `resources/`, `node_modules/`, `bin/`, arquivos ocultos (`.git`, `.env`) e metadados (`composer.json`, `composer.lock`, `package.json`, `package-lock.json`, `phpunit.xml.dist`, `README.md`).
    - Encaminha internamente todas as demais requisições para `public/$1`.
 2. **Diretório público (`public/.htaccess`):**
    - Atua como conjunto principal de regras quando o DocumentRoot já aponta diretamente para `public/` (ou após o encaminhamento interno da raiz).

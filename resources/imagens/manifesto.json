@@ -1,0 +1,83 @@
+{
+  "descricao": "Manifesto das fotografias do portal (WDLC Fase 4). Os originais ficam fora do repositório; gerar com: composer images -- \"<pasta-dos-originais>\".",
+  "larguras": [
+    480,
+    960
+  ],
+  "peso_maximo_bytes": 81920,
+  "fotos": [
+    {
+      "slug": "templo-sede-fachada",
+      "origem": "WhatsApp Image 2026-12-14 at 16.34.54.jpeg",
+      "recorte": {
+        "x": 0,
+        "y": 60,
+        "largura": 1440,
+        "altura": 1080
+      },
+      "desfocar": [],
+      "alt": "Fachada do templo sede da Igreja Missionária Nova Esperança: edifício branco de dois pisos com janelas gradeadas, muro de betão e portão metálico, numa rua de terra batida no Bairro Kifangondo.",
+      "legenda": "Templo sede no Bairro Kifangondo, Ícolo e Bengo."
+    },
+    {
+      "slug": "culto-celebracao-louvor",
+      "origem": "WhatsApp Image 2026-12-14 at 16.42.53.jpeg",
+      "recorte": {
+        "x": 240,
+        "y": 140,
+        "largura": 1360,
+        "altura": 907
+      },
+      "desfocar": [],
+      "alt": "Jovens de camisa branca e faixas de capulana dançam em louvor em frente ao altar durante um culto de celebração, com o salão do templo cheio de membros e visitantes.",
+      "legenda": "Louvor da juventude num culto de celebração."
+    },
+    {
+      "slug": "coral-infantil-celebracao",
+      "origem": "WhatsApp Image 2026-12-14 at 16.34.50 (1).jpeg",
+      "recorte": {
+        "x": 0,
+        "y": 0,
+        "largura": 1600,
+        "altura": 1067
+      },
+      "desfocar": [
+        {
+          "x": 0,
+          "y": 440,
+          "largura": 360,
+          "altura": 280
+        }
+      ],
+      "alt": "Coral infantil de camisolas azuis e amarelas, visto de costas, apresenta-se diante da congregação reunida no salão do templo.",
+      "legenda": "Apresentação do coral infantil."
+    },
+    {
+      "slug": "coral-das-mamas",
+      "origem": "WhatsApp Image 2026-12-14 at 16.42.51.jpeg",
+      "recorte": {
+        "x": 0,
+        "y": 100,
+        "largura": 1600,
+        "altura": 1000
+      },
+      "desfocar": [],
+      "alt": "Coral das Mamãs, com cerca de vinte senhoras de vestidos e lenços de capulana laranja e azul e camisolas laranja, posa no salão do templo à volta do Pr. Salvador Adão, que abre os braços ao centro.",
+      "legenda": "Coral das Mamãs com o Pr. Salvador Adão."
+    },
+    {
+      "slug": "pastor-salvador-adao-familia",
+      "origem": "WhatsApp Image 2026-12-14 at 16.42.50.jpeg",
+      "recorte": {
+        "x": 0,
+        "y": 80,
+        "largura": 1200,
+        "altura": 1500
+      },
+      "desfocar": [],
+      "alt": "Pr. Salvador Adão, de camisa clerical bege, sorri ao lado da esposa, Juliana, de casaco rosa, e das duas filhas, de saias plissadas azul e roxa, no salão do templo.",
+      "legenda": "Pr. Salvador Adão com a esposa, Juliana, e as filhas.",
+      "autorizacao": "Publicação das filhas menores autorizada pelos pais (Pr. Salvador Adão e esposa)."
+    }
+  ]
+}

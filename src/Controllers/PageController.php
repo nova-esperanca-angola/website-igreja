@@ -10,6 +10,9 @@ use RuntimeException;
 
 final class PageController
 {
+    /** @var array<string, mixed>|null Dados institucionais (docs/dados-institucionais.json), lidos uma vez. */
+    private ?array $institutionalData = null;
+
     /**
      * @param array<string, mixed> $appConfig
      * @param list<Route>          $navRoutes
@@ -97,6 +100,7 @@ final class PageController
 
         $content = $this->renderTemplate($viewFile, array_merge($viewData, [
             'app' => $this->appConfig,
+            'dados' => $this->institutionalData(),
             'pageTitle' => $pageTitle,
             'pageDescription' => $pageDescription,
             'currentPath' => $currentPath,
@@ -110,6 +114,25 @@ final class PageController
             'currentPath' => $currentPath,
             'content' => $content,
         ]);
+    }
+
+    /**
+     * @return array<string, mixed>
+     */
+    private function institutionalData(): array
+    {
+        if ($this->institutionalData !== null) {
+            return $this->institutionalData;
+        }
+
+        $dataFile = (string) ($this->appConfig['data_file'] ?? '');
+        if ($dataFile === '' || !is_file($dataFile)) {
+            return $this->institutionalData = [];
+        }
+
+        $decoded = json_decode((string) file_get_contents($dataFile), true, 512, JSON_THROW_ON_ERROR);
+
+        return $this->institutionalData = is_array($decoded) ? $decoded : [];
     }
 
     private function resolveSafeViewPath(string $relativePath): string
@@ -140,6 +163,10 @@ final class PageController
     private function renderTemplate(string $templateFile, array $data): string
     {
         $e = static fn (string $value): string => htmlspecialchars($value, ENT_QUOTES | ENT_SUBSTITUTE, 'UTF-8');
+        $partial = fn (string $name, array $vars = []): string => $this->renderTemplate(
+            $this->resolveSafeViewPath('partials/' . $name . '.php'),
+            $vars,
+        );
 
         extract($data, EXTR_SKIP);
 

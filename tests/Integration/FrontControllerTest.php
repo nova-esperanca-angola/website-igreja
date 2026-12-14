@@ -78,10 +78,115 @@ final class FrontControllerTest extends TestCase
         self::assertStringContainsString('aria-current="page"', $response->body);
         self::assertStringContainsString('https://wa.me/244930561688', $response->body);
         self::assertStringNotContainsString('fonts.googleapis', $response->body);
+        self::assertStringNotContainsString('mailto:', $response->body, 'A igreja não tem e-mail.');
+        self::assertStringNotContainsString('@novaesperanca', $response->body);
         self::assertStringNotContainsString('cdn.tailwindcss', $response->body, 'Tailwind deve ser compilado, nunca via CDN.');
 
         self::assertFileExists($this->projectRoot . '/public/assets/css/app.css');
         self::assertFileExists($this->projectRoot . '/public/assets/img/logo-imne.svg');
+    }
+
+    public function testEveryImageHasAltAndInitialImageWeightStaysUnderBudget(): void
+    {
+        foreach ($this->routes as $route) {
+            $body = $this->router->dispatch(
+                Request::fromGlobals(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => $route->path])
+            )->body;
+
+            preg_match_all('/<img\b[^>]*>/s', $body, $images);
+            $initialBytes = 0;
+
+            foreach ($images[0] as $img) {
+                self::assertMatchesRegularExpression('/\salt="/', $img, "Imagem sem alt em {$route->path}: {$img}");
+
+                if (str_contains($img, '/assets/img/fotos/')) {
+                    self::assertDoesNotMatchRegularExpression('/\salt=""/', $img, "Fotografia com alt vazio em {$route->path}.");
+                    self::assertMatchesRegularExpression('/\swidth="\d+"/', $img);
+                    self::assertMatchesRegularExpression('/\sheight="\d+"/', $img);
+                }
+
+                if (!str_contains($img, 'loading="lazy"') && preg_match('/\ssrc="([^"]+)"/', $img, $src) === 1) {
+                    $file = $this->projectRoot . '/public' . strtok($src[1], '?');
+                    self::assertFileExists($file);
+                    $initialBytes += (int) filesize($file);
+                }
+            }
+
+            self::assertLessThan(200 * 1024, $initialBytes, "Imagens do carregamento inicial de {$route->path} somam {$initialBytes} bytes.");
+        }
+    }
+
+    public function testSobrePageShowsFaithStatementPastoralMessageAndMissionProject(): void
+    {
+        $body = $this->router->dispatch(
+            Request::fromGlobals(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => '/sobre'])
+        )->body;
+
+        self::assertStringContainsString('Declaração de fé', $body);
+        self::assertStringContainsString('Uma palavra do nosso pastor', $body);
+        self::assertStringContainsString('Pr. Salvador Adão', $body);
+        self::assertStringContainsString('Projecto Missão Integral Angola', $body);
+        self::assertStringContainsString('https://jami.com.br/projeto/projeto-missao-integral-angola/', $body);
+        self::assertStringContainsString('templo-sede-fachada-960.webp', $body);
+        self::assertStringContainsString('fetchpriority="high"', $body);
+        self::assertMatchesRegularExpression('#<img[^>]+pastor-salvador-adao-familia-960\.webp[^>]+loading="lazy"#s', $body, 'A foto da família pastoral deve carregar sob demanda.');
+    }
+
+    public function testHomeUsesEditorialPhotoBlocksInsteadOfGallery(): void
+    {
+        $body = $this->router->dispatch(
+            Request::fromGlobals(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => '/'])
+        )->body;
+
+        self::assertStringNotContainsString('Vida em comunidade', $body, 'A página inicial não tem galeria.');
+        self::assertStringContainsString('Uma família para pertencer', $body);
+        self::assertStringContainsString('As crianças no centro', $body);
+        self::assertStringContainsString('coral-das-mamas-960.webp', $body);
+        self::assertStringContainsString('coral-infantil-celebracao-960.webp', $body);
+        self::assertStringContainsString('href="/ministerios"', $body);
+        self::assertSame(2, substr_count($body, 'loading="lazy"'), 'As fotos da página inicial carregam sob demanda.');
+        self::assertStringNotContainsString('pastor-salvador-adao-familia', $body);
+    }
+
+    public function testScheduleConfirmedByPastorIsShownOnHomeAndCultos(): void
+    {
+        foreach (['/', '/cultos'] as $path) {
+            $body = $this->router->dispatch(
+                Request::fromGlobals(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => $path])
+            )->body;
+
+            self::assertStringContainsString('Domingo', $body);
+            self::assertStringContainsString('09:00', $body);
+            self::assertStringContainsString('13:00', $body);
+            self::assertStringContainsString('Terça-feira', $body);
+            self::assertStringContainsString('Quinta-feira', $body);
+            self::assertStringContainsString('20:00', $body);
+            self::assertStringNotContainsString('08:30', $body, 'Horário provisório antigo não deve aparecer.');
+        }
+    }
+
+    public function testCultosPageHighlightsWorshipPhoto(): void
+    {
+        $body = $this->router->dispatch(
+            Request::fromGlobals(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => '/cultos'])
+        )->body;
+
+        self::assertMatchesRegularExpression('#<img[^>]+culto-celebracao-louvor-960\.webp[^>]+fetchpriority="high"#s', $body);
+    }
+
+    public function testContribuirPageShowsOnlyVerifiedPaymentChannels(): void
+    {
+        $body = $this->router->dispatch(
+            Request::fromGlobals(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => '/contribuir'])
+        )->body;
+
+        self::assertStringContainsString('Igreja Missionária Nova Esperança - Escola', $body);
+        self::assertStringContainsString('Multicaixa Express', $body);
+        self::assertStringContainsString('AO06 0005 0000 6972 1564 1019 7', $body);
+        self::assertStringContainsString('BCIDAOLU', $body);
+        self::assertStringNotContainsString('Banco Atlântico', $body, 'Conta não verificada não pode ser publicada.');
+        self::assertStringNotContainsString('5089', $body);
+        self::assertStringContainsString('https://wa.me/244930561688', $body);
     }
 
     public function testEscolaInfantilPageContainsExternalPortalCta(): void

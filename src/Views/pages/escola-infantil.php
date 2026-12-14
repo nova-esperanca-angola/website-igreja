@@ -12,7 +12,7 @@ declare(strict_types=1);
     <p class="max-w-prose text-lg text-tinta-600"><?= $e($route->description) ?></p>
     <p>
         <a class="btn-primario" href="https://escola.novaesperanca.ao" rel="noopener noreferrer" target="_blank">
-            Acessar o Portal da Escola Infantil Nova Esperança
+            Aceder ao Portal da Escola Infantil Nova Esperança
         </a>
     </p>
 </section>

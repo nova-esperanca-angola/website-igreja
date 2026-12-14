@@ -8,8 +8,8 @@
     "fundacao": "2012-04-15",
     "lema": "Uma igreja viva, proclamando esperança e servindo à comunidade em amor",
     "referencia_biblica": "Jeremias 29:11 / Hebreus 6:19",
-    "visao": "Ser uma igreja bíblica, relevante e missionária, reconhecida em Luanda pelo impacto transformador na vida das famílias, pelo cuidado com os mais vulneráveis e pela formação de discípulos maduros e fiéis a Cristo.",
-    "missao": "Glorificar a Deus por meio da adoração sincera, pregação expositiva das Escrituras Sagradas, discipulado transformador e serviço integral ao próximo em Luanda e até aos confins da Terra.",
+    "visao": "Ser uma igreja bíblica, relevante e missionária, reconhecida no Bairro Kifangondo e em toda a Província de Ícolo e Bengo pelo impacto transformador na vida das famílias, pelo cuidado com os mais vulneráveis e pela formação de discípulos maduros e fiéis a Cristo.",
+    "missao": "Glorificar a Deus por meio da adoração sincera, da pregação expositiva das Escrituras Sagradas, do discipulado transformador e do serviço integral ao próximo, em Ícolo e Bengo, em Angola e até aos confins da Terra.",
     "valores": [
       "Centralidade das Escrituras (Sola Scriptura)",
       "Graça e Acolhimento Incondicional",
@@ -19,16 +19,16 @@
     ]
   },
   "declaracao_fe": {
-    "resumo": "Cremos nas verdades fundamentais do Evangelho e compartilhamos integralmente os princípios bíblicos e doutrinários da Convenção Batista Nacional (CBN - Brasil), com fidelidade às Escrituras, atuação dinâmica do Espírito Santo e ordenanças bíblicas batistas.",
+    "resumo": "Cremos nas verdades fundamentais do Evangelho e partilhamos integralmente os princípios bíblicos e doutrinários da Convenção Batista Nacional (CBN - Brasil), com fidelidade às Escrituras, abertura à acção dinâmica do Espírito Santo e prática das ordenanças bíblicas baptistas.",
     "doutrinas_centrais": [
-      "Inspiração verbal e plenária e autoridade inerrante da Bíblia Sagrada",
-      "Existência de um só Deus eterno em três pessoas: Pai, Filho e Espírito Santo",
-      "Divindade e humanidade plena de Jesus Cristo, Sua morte expiatória e ressurreição corporal",
-      "Salvação outorgada soberanamente pela graça mediante a fé somente em Cristo",
-      "Habitação do Espírito Santo, batismo no Espírito Santo e atualidade de todos os dons espirituais",
-      "Batismo bíblico por imersão para crentes e memorial da Ceia do Senhor",
-      "Autonomia da igreja local sob o senhorio de Cristo e cooperação fraterna voluntária",
-      "A Igreja como corpo vivo de Cristo enviada ao mundo para adorar, pregar e servir"
+      "A Palavra de Deus: a Bíblia Sagrada, Antigo e Novo Testamento, é verbal e plenariamente inspirada por Deus e constitui a autoridade suprema e suficiente para a fé, a conduta e a doutrina da igreja.",
+      "A Trindade: há um só Deus, vivo e verdadeiro, que subsiste eternamente em três pessoas — o Pai, o Filho e o Espírito Santo —, iguais em poder, substância e glória.",
+      "Jesus Cristo: cremos na Sua plena divindade e perfeita humanidade, no Seu nascimento virginal, na Sua vida sem pecado, na Sua morte vicária e expiatória na cruz, na Sua ressurreição corporal, na Sua ascensão aos céus e no Seu regresso pessoal e visível.",
+      "A Salvação: é concedida pela graça de Deus, somente mediante a fé em Jesus Cristo, e não por obras ou méritos humanos.",
+      "O Espírito Santo: habita no crente desde a conversão; cremos no baptismo no Espírito Santo como revestimento de poder para o testemunho e o serviço, na actualidade de todos os dons espirituais e numa vida santa, cheia do fruto do Espírito.",
+      "As Ordenanças: o baptismo por imersão, dos que crêem, em nome do Pai, do Filho e do Espírito Santo, e a Ceia do Senhor, memorial do sacrifício de Cristo celebrado pela igreja até que Ele venha.",
+      "A Igreja Local: cada congregação é autónoma no seu governo, sob o senhorio de Cristo, e coopera fraternal e voluntariamente com as igrejas irmãs; todo o crente tem livre acesso a Deus por meio de Jesus Cristo, o único Mediador.",
+      "A Missão da Igreja: a Igreja é o corpo vivo de Cristo, enviada ao mundo para adorar, pregar o Evangelho e servir o próximo, defendendo a liberdade de consciência e de culto de cada pessoa."
     ]
   },
   "lideranca": [
@@ -38,67 +38,57 @@
       "bio": "Graduado em Teologia Pastoral, com ministério dedicado à proclamação expositiva, plantação de igrejas e cuidado comunitário em Angola."
     }
   ],
+  "mensagem_pastoral": {
+    "estado": "rascunho_pendente_aprovacao",
+    "titulo": "Uma palavra do nosso pastor",
+    "paragrafos": [
+      "Graça e paz! É com alegria que o recebemos na Igreja Missionária Nova Esperança. Seja qual for a sua história, aqui encontrará uma família que procura viver o Evangelho de Jesus Cristo com simplicidade, alegria e amor ao próximo.",
+      "No Bairro Kifangondo, temos visto Deus cumprir a promessa de Jeremias 29:11: Ele tem para nós pensamentos de paz, para nos dar um futuro e uma esperança. Essa esperança anima os nossos cultos, a Escola Bíblica Dominical, o trabalho com a juventude e o cuidado com as crianças da Escola Infantil Nova Esperança.",
+      "Acreditamos que a fé se vive de mãos dadas: na oração, no estudo da Palavra e no serviço às famílias que mais precisam. Por isso, cada actividade da igreja é uma oportunidade para acolher, ensinar e servir.",
+      "Venha visitar-nos num domingo, às 09:00, ou fale connosco pelo WhatsApp. Teremos todo o gosto em conhecê-lo, orar consigo e caminhar consigo na fé."
+    ],
+    "assinatura": "Pr. Salvador Adão",
+    "cargo": "Pastor Titular"
+  },
   "cultos": [
     {
       "dia_semana": "Domingo",
-      "horario_inicio": "08:30",
-      "horario_fim": "09:45",
-      "nome": "Escola Bíblica Dominical (EBD)",
-      "publico_alvo": "Todas as idades (classes infantil, juventude e adultos)",
-      "descricao": "Estudo sistemático e interativo das Sagradas Escrituras em classes apropriadas."
+      "horario_inicio": "09:00",
+      "horario_fim": "13:00",
+      "nome": "Culto de Domingo",
+      "publico_alvo": "Toda a congregação e visitantes",
+      "descricao": "Reunião principal da igreja, com louvor congregacional e pregação da Palavra.",
+      "destaque": true
     },
     {
-      "dia_semana": "Domingo",
-      "horario_inicio": "10:00",
-      "horario_fim": "12:00",
-      "nome": "Culto de Celebração e Adoração",
-      "publico_alvo": "Geral e visitantes",
-      "descricao": "Reunião principal de celebração comunitária com louvor congregacional e pregação bíblica expositiva."
-    },
-    {
-      "dia_semana": "Quarta-feira",
+      "dia_semana": "Terça-feira",
       "horario_inicio": "18:00",
-      "horario_fim": "19:30",
-      "nome": "Reunião de Oração e Intercessão",
-      "publico_alvo": "Membros e intercessores",
-      "descricao": "Momento solene de oração pela nação angolana, pelas famílias, enfermos e obra missionária."
-    },
-    {
-      "dia_semana": "Sexta-feira",
-      "horario_inicio": "18:00",
-      "horario_fim": "19:30",
-      "nome": "Estudo Bíblico e Doutrina",
-      "publico_alvo": "Membros e líderes",
-      "descricao": "Aprofundamento teológico e doutrinário para capacitação espiritual contínua."
-    },
-    {
-      "dia_semana": "Sábado",
-      "horario_inicio": "15:30",
-      "horario_fim": "17:30",
-      "nome": "Encontro da Juventude Nova Esperança",
-      "publico_alvo": "Adolescentes e jovens",
-      "descricao": "Louvor jovem, debates bíblicos, oficinas e integração social."
-    },
-    {
-      "dia_semana": "Última Sexta do Mês",
-      "horario_inicio": "21:00",
-      "horario_fim": "00:00",
-      "nome": "Vigília de Louvor e Clamor",
+      "horario_fim": "20:00",
+      "nome": "Culto de Terça-feira",
       "publico_alvo": "Toda a congregação",
-      "descricao": "Vigília noturna de busca espiritual, intercessão e comunhão."
+      "descricao": "Encontro semanal de oração e estudo da Palavra."
+    },
+    {
+      "dia_semana": "Quinta-feira",
+      "horario_inicio": "18:00",
+      "horario_fim": "20:00",
+      "nome": "Culto de Quinta-feira",
+      "publico_alvo": "Toda a congregação",
+      "descricao": "Encontro semanal de oração e estudo da Palavra."
     }
   ],
+  "cultos_fonte": "Horários confirmados pelo Pr. Salvador Adão em 14/12/2026. Os nomes e descrições dos cultos de terça e quinta são provisórios.",
   "ministerios": [
     {
       "slug": "acao-social",
-      "nome": "Ação Social e Cuidado Comunitário",
-      "proposito": "Expressar o amor de Cristo mediante apoio assistencial e educacional às famílias vulneráveis de Luanda.",
+      "nome": "Acção Social e Cuidado Comunitário",
+      "proposito": "Expressar o amor de Cristo através do apoio assistencial e educacional às famílias vulneráveis do Bairro Kifangondo e arredores.",
       "atividades": [
-        "Distribuição de cestas de alimentos e apoio emergencial",
-        "Apoio operacional e mantenedor à Escola Infantil Nova Esperança",
-        "Mutirões de saúde básica em parceria com voluntários"
+        "Distribuição de cabazes de alimentos e apoio de emergência",
+        "Apoio operacional e de manutenção à Escola Infantil Nova Esperança",
+        "Campanhas comunitárias de saúde básica com o apoio de voluntários"
       ],
-      "lideranca_responsavel": "Supervisão Pastoral / Equipe de Ação Social"
+      "lideranca_responsavel": "Supervisão Pastoral / Equipa de Acção Social"
     },
     {
       "slug": "ensino-ebd",
@@ -106,7 +96,7 @@
       "proposito": "Formar discípulos maduros e arraigados na Palavra de Deus.",
       "atividades": [
         "Classes dominicais por faixa etária",
-        "Curso preparatório para batismo e recepção de membros",
+        "Curso preparatório para o baptismo e a recepção de membros",
         "Oficinas de capacitação de professores bíblicos"
       ],
       "lideranca_responsavel": "Supervisão Pastoral / Professores Voluntários"
@@ -125,10 +115,10 @@
     {
       "slug": "juventude",
       "nome": "Juventude Nova Esperança",
-      "proposito": "Mobilizar a juventude para testemunhar Cristo na sociedade, escolas e universidades.",
+      "proposito": "Mobilizar a juventude para testemunhar de Cristo na sociedade, nas escolas e nas universidades.",
       "atividades": [
         "Reuniões temáticas aos sábados",
-        "Ações evangelísticas em praças e bairros",
+        "Acções evangelísticas em praças e bairros",
         "Acampamentos e conferências anuais de jovens"
       ],
       "lideranca_responsavel": "Supervisão Pastoral / Líderes Jovens"
@@ -138,9 +128,9 @@
       "nome": "Diaconia e Recepção",
       "proposito": "Garantir o acolhimento fraterno e o suporte logístico nas reuniões da igreja.",
       "atividades": [
-        "Equipe de boas-vindas e orientação aos visitantes",
-        "Apoio prático aos idosos e pessoas com deficiência física",
-        "Organização da mesa da Santa Ceia e materiais de culto"
+        "Equipa de boas-vindas e orientação aos visitantes",
+        "Apoio prático aos idosos e às pessoas com deficiência física",
+        "Preparação da mesa da Santa Ceia e dos materiais de culto"
       ],
       "lideranca_responsavel": "Supervisão Pastoral / Corpo Diaconal"
     }
@@ -164,14 +154,43 @@
   "contato": {
     "telefone_principal": "+244 930 561 688",
     "whatsapp": "+244 930 561 688",
-    "email": "secretaria@novaesperanca.ao",
-    "email_pastoral": "salvadoradao@hotmail.com",
-    "email_missoes": "missoes@novaesperanca.ao",
     "redes_sociais": {
       "facebook": "https://facebook.com/imne.angola",
       "instagram": "https://instagram.com/imne_luanda",
       "youtube": "https://youtube.com/@imneluanda"
     }
+  },
+  "contribuicoes": {
+    "fonte": "https://social.imne.ao/",
+    "nota": "Os mesmos canais bancários do projecto social (Escola Cristã Nova Esperança) recebem dízimos, ofertas e apoio missionário.",
+    "titular": "Igreja Missionária Nova Esperança - Escola",
+    "moeda": "Kwanza (AOA / Kz)",
+    "comprovativo_whatsapp": "+244 930 561 688",
+    "canais": [
+      {
+        "tipo": "multicaixa_express",
+        "nome": "Multicaixa Express",
+        "numero": "930 561 688",
+        "verificado": true
+      },
+      {
+        "tipo": "transferencia",
+        "nome": "Banco BCI",
+        "conta": "0005-0000-6972-1564-1019-7",
+        "iban": "AO06 0005 0000 6972 1564 1019 7",
+        "swift": "BCIDAOLU",
+        "verificado": true
+      },
+      {
+        "tipo": "transferencia",
+        "nome": "Banco Atlântico",
+        "conta": "0005-0000-5089-22202-1014-6",
+        "iban": "AO06 0005 0000 5089 2220 2101 4",
+        "swift": "BMAOAOLU",
+        "verificado": false,
+        "pendencia": "IBAN falha a verificação do dígito de controlo (mod 97) e o número local tem 22 dígitos; confirmar com a tesouraria antes de publicar."
+      }
+    ]
   },
   "publicos_alvo": {
     "primario": {
@@ -179,8 +198,8 @@
       "dispositivos_predominantes": "Smartphones móveis Android (3G)",
       "prioridades": [
         "Consulta imediata a horários de cultos",
-        "Trajetos de candongueiro/táxi e pontos de referência locais",
-        "Contato pastoral direto via WhatsApp",
+        "Trajectos de candongueiro/táxi e pontos de referência locais",
+        "Contacto pastoral directo via WhatsApp",
         "Engajamento em ministérios locais"
       ]
     },
@@ -197,8 +216,8 @@
   "projetos_vinculados": [
     {
       "nome": "Escola Infantil Nova Esperança",
-      "tipo": "Projeto Socioeducacional e Creche Comunitária",
-      "descricao": "Iniciativa mantida pela IMNE voltada ao desenvolvimento integral, nutrição e pré-escola para crianças vulneráveis, situada no mesmo bairro (Kifangondo).",
+      "tipo": "Projecto Socioeducacional e Creche Comunitária",
+      "descricao": "Iniciativa mantida pela IMNE dedicada ao desenvolvimento integral, à nutrição e ao ensino pré-escolar de crianças vulneráveis, situada no mesmo bairro (Kifangondo).",
       "url_portal": "https://escola.novaesperanca.ao",
       "repositorio": "nova-esperanca-angola/projeto-social-escola"
     },
@@ -208,6 +227,51 @@
       "descricao": "Monitoramento de séries temporais de educação infantil em Angola com dados oficiais do Banco Mundial e UNESCO.",
       "url_portal": "https://diagnostico.novaesperanca.ao",
       "repositorio": "nova-esperanca-angola/diagnostico-educacional-luanda"
+    }
+  ],
+  "projeto_missao_integral": {
+    "nome": "Projecto Missão Integral Angola",
+    "agencia": "JAMI — agência missionária transcultural da Convenção Batista Nacional (CBN - Brasil)",
+    "visao": "Ganhar vidas para Cristo e torná-Lo conhecido em toda a Terra, formando líderes e obreiros, em obediência à Grande Comissão (Mateus 28:19-20).",
+    "missao": "Tornar-se uma referência teológica, missiológica e social em Angola e além-fronteiras, com um modelo de gestão capaz de se auto-sustentar.",
+    "url": "https://jami.com.br/projeto/projeto-missao-integral-angola/",
+    "fonte": "Página do projecto no portal da JAMI (texto parafraseado)."
+  },
+  "galeria": [
+    {
+      "slug": "templo-sede-fachada",
+      "alt": "Fachada do templo sede da Igreja Missionária Nova Esperança: edifício branco de dois pisos com janelas gradeadas, muro de betão e portão metálico, numa rua de terra batida no Bairro Kifangondo.",
+      "legenda": "Templo sede no Bairro Kifangondo, Ícolo e Bengo.",
+      "largura": 960,
+      "altura": 720
+    },
+    {
+      "slug": "culto-celebracao-louvor",
+      "alt": "Jovens de camisa branca e faixas de capulana dançam em louvor em frente ao altar durante um culto de celebração, com o salão do templo cheio de membros e visitantes.",
+      "legenda": "Louvor da juventude num culto de celebração.",
+      "largura": 960,
+      "altura": 640
+    },
+    {
+      "slug": "coral-infantil-celebracao",
+      "alt": "Coral infantil de camisolas azuis e amarelas, visto de costas, apresenta-se diante da congregação reunida no salão do templo.",
+      "legenda": "Apresentação do coral infantil.",
+      "largura": 960,
+      "altura": 640
+    },
+    {
+      "slug": "coral-das-mamas",
+      "alt": "Coral das Mamãs, com cerca de vinte senhoras de vestidos e lenços de capulana laranja e azul e camisolas laranja, posa no salão do templo à volta do Pr. Salvador Adão, que abre os braços ao centro.",
+      "legenda": "Coral das Mamãs com o Pr. Salvador Adão.",
+      "largura": 960,
+      "altura": 600
+    },
+    {
+      "slug": "pastor-salvador-adao-familia",
+      "alt": "Pr. Salvador Adão, de camisa clerical bege, sorri ao lado da esposa, Juliana, de casaco rosa, e das duas filhas, de saias plissadas azul e roxa, no salão do templo.",
+      "legenda": "Pr. Salvador Adão com a esposa, Juliana, e as filhas.",
+      "largura": 960,
+      "altura": 1200
     }
   ]
 }

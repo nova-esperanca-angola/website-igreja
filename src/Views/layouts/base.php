@@ -87,7 +87,6 @@ $whatsappUrl = 'https://wa.me/244930561688';
             <div>
                 <h2 class="text-base font-bold text-branco">Fale connosco</h2>
                 <p class="mt-2">WhatsApp / Telefone: <a class="font-semibold text-branco underline underline-offset-2" href="tel:+244930561688">+244 930 561 688</a></p>
-                <p class="mt-1">E-mail: <a class="font-semibold text-branco underline underline-offset-2" href="mailto:secretaria@novaesperanca.ao">secretaria@novaesperanca.ao</a></p>
                 <p class="mt-4"><a class="btn-primario" href="<?= $e($whatsappUrl) ?>" rel="noopener noreferrer">Conversar no WhatsApp</a></p>
             </div>
         </div>

@@ -12,7 +12,7 @@ Options -Indexes -MultiViews
     RewriteRule ^\.well-known/ - [L]
 
     # 2. Bloqueia acesso direto a diretórios privados da aplicação e documentação interna
-    RewriteRule ^(src|docs|tests|vendor|resources|node_modules)(/|$) - [F,L,NC]
+    RewriteRule ^(src|docs|tests|vendor|resources|node_modules|bin)(/|$) - [F,L,NC]
 
     # 3. Bloqueia acesso a arquivos ocultos (.git, .env, .htaccess, etc.)
     RewriteRule (?:^|/)\. - [F,L]

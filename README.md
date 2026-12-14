@@ -11,7 +11,7 @@ Site institucional oficial da **Igreja Missionária Nova Esperança** sediada no
 | **1** | [#1](https://github.com/nova-esperanca-angola/website-igreja/issues/1) | Levantamento de Requisitos e Identidade Institucional em Luanda | ✅ Concluído |
 | **2** | [#2](https://github.com/nova-esperanca-angola/website-igreja/issues/2) | Arquitetura da Informação e Estrutura de Rotas PHP (.htaccess) | ✅ Concluído |
 | **3** | [#3](https://github.com/nova-esperanca-angola/website-igreja/issues/3) | Guia de Estilo Visual e Layout Mobile-First com Tailwind CSS | ✅ Concluído |
-| **4** | [#4](https://github.com/nova-esperanca-angola/website-igreja/issues/4) | Produção de Textos Institucionais e Otimização de Imagens (WebP) | ⏳ A Iniciar |
+| **4** | [#4](https://github.com/nova-esperanca-angola/website-igreja/issues/4) | Produção de Textos Institucionais e Otimização de Imagens (WebP) | ✅ Concluído |
 | **5** | [#5](https://github.com/nova-esperanca-angola/website-igreja/issues/5) | Implementação dos Templates Modulares em PHP 8.2+ | ⏳ A Iniciar |
 | **6** | [#6](https://github.com/nova-esperanca-angola/website-igreja/issues/6) | Testes de Performance em Rede Móvel 3G e Validação PHP 8.x | ⏳ A Iniciar |
 | **7** | [#7](https://github.com/nova-esperanca-angola/website-igreja/issues/7) | Setup de Deploy Automatizado no hPanel da Hostinger e SSL | ⏳ A Iniciar |
@@ -32,6 +32,10 @@ Site institucional oficial da **Igreja Missionária Nova Esperança** sediada no
 - [Guia de Estilo Visual, Paleta, Tipografia e Wireframes](docs/guia-de-estilo.md)
 - [Wireframes de Alta Fidelidade (página viva)](docs/design/guia-de-estilo.html)
 - [Tokens Tailwind CSS v4](resources/css/app.css)
+
+### Fase 4 — Conteúdo e Imagens
+- [Textos Institucionais, Norma Ortográfica e Fotografias WebP](docs/conteudo-institucional.md)
+- [Manifesto das Fotografias](resources/imagens/manifesto.json)
 
 ---
 
@@ -54,6 +58,12 @@ composer serve
 npm install
 npm run build:css   # gera public/assets/css/app.css (versionado no Git)
 npm run watch:css   # recompila automaticamente durante o desenvolvimento
+```
+
+### Fotografias (WebP ≤ 80 KB)
+
+```bash
+composer images -- "<pasta-dos-originais>"   # gera public/assets/img/fotos/*.webp
 ```
 
 ---

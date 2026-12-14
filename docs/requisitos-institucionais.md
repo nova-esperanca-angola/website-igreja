@@ -67,8 +67,15 @@ A IMNE compartilha integralmente os princípios bíblicos e doutrinários da **C
 
 Todos os encontros presenciais ocorrem no templo sede da igreja no Bairro Kifangondo:
 
-| Dia da Semana | Horário | Nome da Atividade | Público / Descrição |
+| Dia da Semana | Horário | Encontro | Público / Descrição |
 | :--- | :--- | :--- | :--- |
+| **Domingo** | 09:00 – 13:00 | **Culto de Domingo** | Reunião principal da igreja, com louvor congregacional e pregação da Palavra |
+| **Terça-feira** | 18:00 – 20:00 | **Culto de Terça-feira** | Encontro semanal de oração e estudo da Palavra |
+| **Quinta-feira** | 18:00 – 20:00 | **Culto de Quinta-feira** | Encontro semanal de oração e estudo da Palavra |
+
+> Horários confirmados pelo Pr. Salvador Adão em 14/12/2026. Endereço: Província de Ícolo e Bengo, Bairro Kifangondo. Os nomes e descrições dos encontros de terça e quinta são provisórios.
+
+--- | :--- | :--- | :--- |
 | **Domingo** | 08:30 – 09:45 | **Escola Bíblica Dominical (EBD)** | Classes por faixa etária (crianças, jovens, adultos e discipulado de novos convertidos) |
 | **Domingo** | 10:00 – 12:00 | **Culto de Celebração e Adoração** | Reunião pública principal da igreja, com louvor congregacional e pregação bíblica expositiva |
 | **Quarta-feira** | 18:00 – 19:30 | **Reunião de Oração e Intercessão** | Clamor pela nação angolana, famílias da comunidade, enfermos e missões mundiais |
@@ -130,9 +137,7 @@ Para atender tanto à congregação local quanto a parceiros no exterior, os can
 
 - **Telefone Principal:** `+244 930 561 688`
 - **WhatsApp Oficial Institucional:** `+244 930 561 688` (Atendimento pastoral e informações)
-- **E-mail Institucional Geral:** `secretaria@novaesperanca.ao`
-- **E-mail Pastoral:** `salvadoradao@hotmail.com` (Pr. Salvador Adão)
-- **E-mail de Missões e Parcerias Internacionais:** `missoes@novaesperanca.ao`
+- **E-mail:** a igreja não tem e-mail; todo o contacto é feito por telefone e WhatsApp.
 - **Redes Sociais:**
   - Facebook: `facebook.com/imne.angola`
   - Instagram: `@imne_luanda`
@@ -176,5 +181,5 @@ Para atender tanto à congregação local quanto a parceiros no exterior, os can
 - [x] Dias e horários oficiais das celebrações e cultos semanais levantados.
 - [x] Ministérios ativos mapeados (louvor, diaconia, jovens, escola bíblica, ação social e escola infantil).
 - [x] Localização exata em Luanda identificada com coordenadas e instruções de trajeto.
-- [x] Canais oficiais de comunicação mapeados (telefone fixo, WhatsApp com DDI +244, e-mails e redes).
+- [x] Canais oficiais de comunicação mapeados (telefone fixo, WhatsApp com DDI +244 e redes).
 - [x] Definição clara do público primário (comunidade local) e secundário (apoiadores internacionais).
