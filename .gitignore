@@ -16,3 +16,6 @@ php_error.log
 Thumbs.db
 .idea/
 .vscode/
+
+# Dependências Node.js (build do Tailwind CSS)
+/node_modules/

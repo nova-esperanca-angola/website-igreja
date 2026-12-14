@@ -51,7 +51,7 @@ final class FrontControllerTest extends TestCase
 
             self::assertSame(200, $response->statusCode);
             self::assertStringContainsString('<!DOCTYPE html>', $response->body);
-            self::assertStringContainsString('<html lang="pt-AO">', $response->body);
+            self::assertStringContainsString('<html lang="pt-AO"', $response->body);
             self::assertStringContainsString('<title>' . $route->title . ' | IMNE</title>', $response->body);
             self::assertStringContainsString('<nav', $response->body);
             self::assertStringContainsString('<main', $response->body);
@@ -62,6 +62,26 @@ final class FrontControllerTest extends TestCase
                 self::assertStringContainsString('href="' . $navRoute->path . '"', $response->body);
             }
         }
+    }
+
+    public function testLayoutLoadsDesignSystemAssetsAndAccessibilityAids(): void
+    {
+        $response = $this->router->dispatch(
+            Request::fromGlobals(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => '/'])
+        );
+
+        self::assertMatchesRegularExpression('#<link rel="stylesheet" href="/assets/css/app\.css\?v=\d+">#', $response->body);
+        self::assertStringContainsString('href="/assets/img/logo-imne.svg"', $response->body);
+        self::assertStringContainsString('<meta name="theme-color" content="#C8201D">', $response->body);
+        self::assertStringContainsString('href="#conteudo-principal"', $response->body, 'Deve haver link para saltar ao conteúdo.');
+        self::assertStringContainsString('aria-controls="menu-principal"', $response->body);
+        self::assertStringContainsString('aria-current="page"', $response->body);
+        self::assertStringContainsString('https://wa.me/244930561688', $response->body);
+        self::assertStringNotContainsString('fonts.googleapis', $response->body);
+        self::assertStringNotContainsString('cdn.tailwindcss', $response->body, 'Tailwind deve ser compilado, nunca via CDN.');
+
+        self::assertFileExists($this->projectRoot . '/public/assets/css/app.css');
+        self::assertFileExists($this->projectRoot . '/public/assets/img/logo-imne.svg');
     }
 
     public function testEscolaInfantilPageContainsExternalPortalCta(): void

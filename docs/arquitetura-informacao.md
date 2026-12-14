@@ -110,15 +110,21 @@ website-igreja/
 ├── .htaccess                     # Proteção de diretórios privados + forwarding para public/ (Hostinger public_html)
 ├── .gitignore                    # Exclusão de vendor/, cache PHPUnit, .env e logs
 ├── composer.json                 # Autoload PSR-4 (Imne\Website\ -> src/) e PHPUnit (require-dev)
+├── package.json                  # [Fase 3] Tailwind CSS v4 CLI (apenas build de desenvolvimento)
 ├── phpunit.xml.dist              # Configuração da suíte de testes automatizados
 ├── docs/
 │   ├── arquitetura-informacao.md # [Fase 2] Este documento
+│   ├── guia-de-estilo.md         # [Fase 3] Paleta, tipografia, componentes e wireframes
+│   ├── design/                   # [Fase 3] Wireframes de alta fidelidade e logotipo de referência
 │   ├── dados-institucionais.json # [Fase 1] Base canônica de dados em JSON
 │   └── requisitos-institucionais.md
 ├── public/                       # Document Root web (único diretório exposto via HTTP)
 │   ├── .htaccess                 # Regras de URL limpa e Front Controller (Apache/LiteSpeed)
 │   ├── index.php                 # Front Controller (bootstrap + dispatch + resposta HTTP)
-│   └── assets/                   # Assets estáticos públicos (CSS compilado Fase 3, WebP Fase 4)
+│   └── assets/                   # Assets estáticos públicos
+│       ├── css/app.css           # [Fase 3] CSS Tailwind compilado e minificado (versionado)
+│       └── img/logo-imne.svg     # [Fase 3] Emblema web / favicon
+├── resources/css/app.css         # [Fase 3] Fonte Tailwind: tokens de design e componentes base
 ├── src/
 │   ├── Config/
 │   │   ├── app.php               # Metadados institucionais, timezone (Africa/Luanda) e caminhos
@@ -131,7 +137,7 @@ website-igreja/
 │   │   ├── Route.php             # Value Object imutável de contrato de rota
 │   │   └── Router.php            # Despacho de rotas, redirecionamentos 301 e segurança de path
 │   └── Views/
-│       ├── layouts/base.php      # Layout HTML5 semântico base (placeholder para Fases 3 e 5)
+│       ├── layouts/base.php      # Layout base mobile-first (cabeçalho, menu, rodapé) — Fase 3
 │       ├── errors/               # Templates de erro HTTP (404.php, 405.php)
 │       └── pages/                # Views das 7 rotas institucionais
 └── tests/
@@ -150,7 +156,7 @@ A aplicação utiliza o padrão **Front Controller** (`public/index.php`) combin
    - Pensado para o cenário comum de Git Deploy da Hostinger apontando diretamente para `public_html/`.
    - Desabilita `Indexes` e `MultiViews`.
    - Mantém `/.well-known/` acessível para renovação automática de SSL (Let's Encrypt — Fase 7).
-   - Bloqueia com `403 Forbidden` qualquer acesso direto a `src/`, `docs/`, `tests/`, `vendor/`, arquivos ocultos (`.git`, `.env`) e metadados (`composer.json`, `composer.lock`, `phpunit.xml.dist`, `README.md`).
+   - Bloqueia com `403 Forbidden` qualquer acesso direto a `src/`, `docs/`, `tests/`, `vendor/`, `resources/`, `node_modules/`, arquivos ocultos (`.git`, `.env`) e metadados (`composer.json`, `composer.lock`, `package.json`, `package-lock.json`, `phpunit.xml.dist`, `README.md`).
    - Encaminha internamente todas as demais requisições para `public/$1`.
 2. **Diretório público (`public/.htaccess`):**
    - Atua como conjunto principal de regras quando o DocumentRoot já aponta diretamente para `public/` (ou após o encaminhamento interno da raiz).

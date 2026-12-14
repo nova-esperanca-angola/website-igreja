@@ -26,6 +26,8 @@ final class HtaccessRulesTest extends TestCase
         self::assertMatchesRegularExpression('/Options\s+.*-MultiViews/i', $content);
         self::assertMatchesRegularExpression('/RewriteEngine\s+On/i', $content);
         self::assertMatchesRegularExpression('/src\|docs\|tests\|vendor/i', $content);
+        self::assertMatchesRegularExpression('/resources\|node_modules/i', $content);
+        self::assertMatchesRegularExpression('/package\\\.json/i', $content);
         self::assertMatchesRegularExpression('/composer\\\.json/i', $content);
         self::assertStringContainsString('.well-known', $content, 'Deve preservar .well-known para SSL Let\'s Encrypt.');
         self::assertMatchesRegularExpression('/RewriteRule\s+.*public\/\$1/i', $content);

@@ -1,0 +1,119 @@
+/*
+ * Portal Institucional IMNE — Folha de estilo fonte (Tailwind CSS v4)
+ * WDLC Fase 3 (#3): Guia de Estilo Visual e Layout Mobile-First.
+ *
+ * Build: npm run build:css  →  public/assets/css/app.css (minificado, versionado no Git
+ * para que a Hostinger sirva o CSS sem precisar de Node.js no servidor).
+ * Documentação dos tokens e regras de contraste: docs/guia-de-estilo.md
+ */
+@import "tailwindcss";
+
+@source "../../src/Views";
+@source "../../docs/design";
+
+@theme {
+  /* Remove paletas e fontes padrão do Tailwind: só os tokens institucionais existem. */
+  --color-*: initial;
+  --font-*: initial;
+
+  /* Fogo — vermelho extraído do logotipo (globo e chama) */
+  --color-fogo-50: #FDECEC;
+  --color-fogo-100: #FAD4D3;
+  --color-fogo-300: #F87171;
+  --color-fogo-500: #E62E2B; /* cor exata do logotipo: uso decorativo / texto grande */
+  --color-fogo-600: #C8201D; /* botões primários e links sobre fundos claros */
+  --color-fogo-700: #A3161A; /* hover / pressionado */
+  --color-fogo-900: #7F1416;
+
+  /* Tinta — preto quente do logotipo (tipografia) */
+  --color-tinta-900: #15100E;
+  --color-tinta-800: #2A2421;
+  --color-tinta-600: #57514C;
+  --color-tinta-500: #6B645E;
+
+  /* Mármore e pedra — neutros quentes inspirados no fundo do logotipo */
+  --color-pedra-300: #D6D1CB;
+  --color-pedra-200: #E7E2DC;
+  --color-marmore-100: #F2EDE6;
+  --color-marmore-50: #FAF7F2;
+  --color-branco: #FFFFFF;
+
+  /* Tipografia: pilha de sistema (zero download de fontes em redes 3G) */
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji";
+
+  --radius-cartao: 0.75rem;
+  --shadow-cartao: 0 1px 2px rgb(21 16 14 / 0.06), 0 4px 12px rgb(21 16 14 / 0.06);
+}
+
+@layer base {
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-marmore-50 font-sans text-base leading-relaxed text-tinta-900 antialiased;
+  }
+
+  h1, h2, h3 {
+    @apply font-bold tracking-tight text-tinta-900;
+    text-wrap: balance;
+  }
+
+  :focus-visible {
+    @apply outline-3 outline-offset-2 outline-fogo-600;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after { transition: none !important; animation: none !important; }
+  }
+}
+
+/* Componentes base (utilitários customizados: combinam com variantes sm:, hover:, etc.) */
+@utility container-site {
+  @apply mx-auto w-full max-w-6xl px-4 sm:px-6 lg:px-8;
+}
+
+/* Botões — área mínima de toque de 44px (WCAG 2.5.5) */
+@utility btn {
+  @apply inline-flex min-h-11 items-center justify-center gap-2 rounded-full px-5 py-2.5 text-base font-semibold no-underline transition-colors;
+}
+@utility btn-primario {
+  @apply btn bg-fogo-600 text-branco hover:bg-fogo-700;
+}
+@utility btn-secundario {
+  @apply btn border-2 border-tinta-900 bg-transparent text-tinta-900 hover:bg-tinta-900 hover:text-branco;
+}
+@utility btn-claro {
+  @apply btn bg-branco text-tinta-900 hover:bg-marmore-100;
+}
+@utility btn-whatsapp {
+  @apply btn bg-tinta-900 text-branco hover:bg-tinta-800;
+}
+
+@utility link {
+  @apply font-semibold text-fogo-600 underline decoration-2 underline-offset-2 hover:text-fogo-700;
+}
+
+@utility cartao {
+  @apply rounded-cartao border border-pedra-200 bg-branco p-5 shadow-cartao sm:p-6;
+}
+
+@utility selo {
+  @apply inline-flex items-center rounded-full bg-fogo-50 px-3 py-1 text-sm font-semibold text-fogo-700;
+}
+
+@utility titulo-secao {
+  @apply text-2xl sm:text-3xl;
+}
+
+@utility sobretitulo {
+  @apply text-sm font-bold tracking-wider text-fogo-600 uppercase;
+}
+
+@utility conteudo {
+  & > * + * {
+    @apply mt-4;
+  }
+}

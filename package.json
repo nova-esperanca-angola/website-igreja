@@ -1,0 +1,13 @@
+{
+  "name": "website-igreja",
+  "private": true,
+  "description": "Pipeline de build do CSS (Tailwind CSS v4) do portal institucional da IMNE.",
+  "scripts": {
+    "build:css": "tailwindcss -i resources/css/app.css -o public/assets/css/app.css --minify",
+    "watch:css": "tailwindcss -i resources/css/app.css -o public/assets/css/app.css --watch"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

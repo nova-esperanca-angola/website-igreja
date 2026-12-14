@@ -12,13 +12,13 @@ Options -Indexes -MultiViews
     RewriteRule ^\.well-known/ - [L]
 
     # 2. Bloqueia acesso direto a diretórios privados da aplicação e documentação interna
-    RewriteRule ^(src|docs|tests|vendor)(/|$) - [F,L,NC]
+    RewriteRule ^(src|docs|tests|vendor|resources|node_modules)(/|$) - [F,L,NC]
 
     # 3. Bloqueia acesso a arquivos ocultos (.git, .env, .htaccess, etc.)
     RewriteRule (?:^|/)\. - [F,L]
 
     # 4. Bloqueia acesso a arquivos de configuração e metadados do projeto
-    RewriteRule ^(composer\.json|composer\.lock|phpunit\.xml\.dist|README\.md)$ - [F,L,NC]
+    RewriteRule ^(composer\.json|composer\.lock|package\.json|package-lock\.json|phpunit\.xml\.dist|README\.md)$ - [F,L,NC]
 
     # 5. Encaminha todas as demais requisições web de forma transparente para public/
     RewriteCond %{REQUEST_URI} !^/public/

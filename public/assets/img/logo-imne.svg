@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 64" role="img" aria-labelledby="t">
+  <title id="t">Emblema da Igreja Missionária Nova Esperança</title>
+  <!-- Chama -->
+  <path fill="#E62E2B" d="M38 22c8-9 20-10 26-16-1 5-4 8-7 10 6-2 11-6 14-11-1 8-6 14-12 17 5 0 9-2 13-5-3 7-10 12-18 13l-16-8z"/>
+  <!-- Globo -->
+  <ellipse cx="34" cy="40" rx="27" ry="17" fill="#E62E2B"/>
+  <g fill="none" stroke="#FFFFFF" stroke-width="2">
+    <ellipse cx="34" cy="40" rx="21" ry="12"/>
+    <path d="M8 35h52M7 40h54M8 45h52"/>
+  </g>
+  <!-- Cruz -->
+  <path fill="#FFFFFF" stroke="#15100E" stroke-width="1.5" stroke-linejoin="round" d="M30 10h8v13h12v8H38v28h-8V31H18v-8h12z"/>
+</svg>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="pt-AO">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Guia de Estilo Visual (alta fidelidade) | IMNE</title>
+    <!-- Abre localmente direto do disco: usa o mesmo CSS compilado servido em produção. -->
+    <link rel="stylesheet" href="../../public/assets/css/app.css">
+</head>
+<body>
+<header class="border-b border-pedra-200 bg-branco">
+    <div class="container-site flex items-center gap-3 py-4">
+        <img src="../../public/assets/img/logo-imne.svg" alt="" width="48" height="38" class="h-9 w-auto">
+        <div>
+            <p class="sobretitulo">WDLC Fase 3 · Issue #3</p>
+            <h1 class="text-xl sm:text-2xl">Guia de Estilo Visual — Alta Fidelidade</h1>
+        </div>
+    </div>
+</header>
+
+<main class="container-site space-y-16 py-10">
+
+    <!-- 1. Paleta -->
+    <section aria-labelledby="paleta" class="space-y-4">
+        <h2 id="paleta" class="titulo-secao">1. Paleta institucional</h2>
+        <p class="max-w-prose text-tinta-600">Cores extraídas do logotipo: o vermelho do globo e da chama (<strong>Fogo</strong>), o preto quente da tipografia (<strong>Tinta</strong>) e o mármore claro do fundo (<strong>Mármore / Pedra</strong>). Razões de contraste calculadas pela fórmula WCAG 2.x.</p>
+        <ul class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
+            <li class="cartao p-0! overflow-hidden"><div class="h-16 bg-fogo-500"></div><div class="p-3 text-sm"><strong>fogo-500</strong><br>#E62E2B<br><span class="text-tinta-600">Logotipo · decorativo</span></div></li>
+            <li class="cartao p-0! overflow-hidden"><div class="h-16 bg-fogo-600"></div><div class="p-3 text-sm"><strong>fogo-600</strong><br>#C8201D<br><span class="text-tinta-600">Branco: 5,71:1 AA</span></div></li>
+            <li class="cartao p-0! overflow-hidden"><div class="h-16 bg-fogo-700"></div><div class="p-3 text-sm"><strong>fogo-700</strong><br>#A3161A<br><span class="text-tinta-600">Branco: 7,82:1 AAA</span></div></li>
+            <li class="cartao p-0! overflow-hidden"><div class="h-16 bg-fogo-50"></div><div class="p-3 text-sm"><strong>fogo-50</strong><br>#FDECEC<br><span class="text-tinta-600">fogo-700: 6,84:1</span></div></li>
+            <li class="cartao p-0! overflow-hidden"><div class="h-16 bg-tinta-900"></div><div class="p-3 text-sm"><strong>tinta-900</strong><br>#15100E<br><span class="text-tinta-600">Branco: 18,88:1</span></div></li>
+            <li class="cartao p-0! overflow-hidden"><div class="h-16 bg-tinta-600"></div><div class="p-3 text-sm"><strong>tinta-600</strong><br>#57514C<br><span class="text-tinta-600">s/ mármore: 7,31:1</span></div></li>
+            <li class="cartao p-0! overflow-hidden"><div class="h-16 bg-pedra-300"></div><div class="p-3 text-sm"><strong>pedra-300</strong><br>#D6D1CB<br><span class="text-tinta-600">s/ tinta: 12,44:1</span></div></li>
+            <li class="cartao p-0! overflow-hidden"><div class="h-16 bg-pedra-200"></div><div class="p-3 text-sm"><strong>pedra-200</strong><br>#E7E2DC<br><span class="text-tinta-600">Bordas e divisórias</span></div></li>
+            <li class="cartao p-0! overflow-hidden"><div class="h-16 bg-marmore-100"></div><div class="p-3 text-sm"><strong>marmore-100</strong><br>#F2EDE6<br><span class="text-tinta-600">Hover neutro</span></div></li>
+            <li class="cartao p-0! overflow-hidden"><div class="h-16 border-b border-pedra-200 bg-marmore-50"></div><div class="p-3 text-sm"><strong>marmore-50</strong><br>#FAF7F2<br><span class="text-tinta-600">Fundo da página</span></div></li>
+            <li class="cartao p-0! overflow-hidden"><div class="h-16 border-b border-pedra-200 bg-branco"></div><div class="p-3 text-sm"><strong>branco</strong><br>#FFFFFF<br><span class="text-tinta-600">Superfícies</span></div></li>
+            <li class="cartao p-0! overflow-hidden"><div class="h-16 bg-fogo-300"></div><div class="p-3 text-sm"><strong>fogo-300</strong><br>#F87171<br><span class="text-tinta-600">Links s/ tinta: 6,83:1</span></div></li>
+        </ul>
+    </section>
+
+    <!-- 2. Tipografia -->
+    <section aria-labelledby="tipografia" class="space-y-4">
+        <h2 id="tipografia" class="titulo-secao">2. Tipografia (pilha de sistema)</h2>
+        <p class="max-w-prose text-tinta-600">Nenhuma fonte é descarregada: <code>-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, …</code>. Em Android usa Roboto; em iPhone, San Francisco; em Windows, Segoe UI.</p>
+        <div class="cartao space-y-3">
+            <p class="text-5xl font-bold tracking-tight">H1 desktop · 48px</p>
+            <p class="text-3xl font-bold tracking-tight">H1 mobile / H2 desktop · 30px</p>
+            <p class="text-2xl font-bold tracking-tight">H2 mobile · 24px</p>
+            <p class="text-lg font-bold">H3 · 18px</p>
+            <p class="text-lg text-tinta-600">Lead · 18px — Uma igreja viva, proclamando esperança e servindo à comunidade em amor.</p>
+            <p>Corpo · 16px / 1,625 — Glorificar a Deus por meio da adoração sincera, pregação expositiva das Escrituras Sagradas, discipulado transformador e serviço integral ao próximo.</p>
+            <p class="text-sm text-tinta-600">Pequeno · 14px — legendas, rodapé e metadados.</p>
+            <p class="sobretitulo">Sobretítulo · 14px caixa alta</p>
+        </div>
+    </section>
+
+    <!-- 3. Componentes -->
+    <section aria-labelledby="componentes" class="space-y-4">
+        <h2 id="componentes" class="titulo-secao">3. Componentes base</h2>
+        <div class="cartao flex flex-wrap items-center gap-3">
+            <a class="btn-primario" href="#componentes">Botão primário</a>
+            <a class="btn-secundario" href="#componentes">Botão secundário</a>
+            <a class="btn-whatsapp" href="#componentes">WhatsApp</a>
+            <span class="selo">Selo / destaque</span>
+            <a class="link" href="#componentes">Link de texto</a>
+        </div>
+        <div class="flex flex-wrap items-center gap-3 rounded-cartao bg-tinta-900 p-6">
+            <a class="btn-claro" href="#componentes">Botão claro (fundo escuro)</a>
+            <a class="btn-primario" href="#componentes">Primário sobre tinta</a>
+        </div>
+    </section>
+
+    <!-- 4. Hero -->
+    <section aria-labelledby="hero" class="space-y-4">
+        <h2 id="hero" class="titulo-secao">4. Hero (página inicial)</h2>
+        <div class="overflow-hidden rounded-cartao border border-pedra-200 bg-branco">
+            <div class="grid items-center gap-8 p-6 sm:p-10 lg:grid-cols-[3fr_2fr]">
+                <div class="conteudo">
+                    <p class="sobretitulo">Bairro Kifangondo · Ícolo e Bengo</p>
+                    <p class="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">Igreja Missionária Nova Esperança</p>
+                    <p class="max-w-prose text-lg text-tinta-600">Uma igreja viva, proclamando esperança e servindo à comunidade em amor.</p>
+                    <div class="flex flex-col gap-3 pt-2 sm:flex-row">
+                        <a class="btn-primario" href="#hero">Ver horários dos cultos</a>
+                        <a class="btn-secundario" href="#hero">Como chegar</a>
+                    </div>
+                </div>
+                <div class="cartao border-t-4 border-t-fogo-600">
+                    <p class="text-lg font-bold">Todos os domingos</p>
+                    <dl class="mt-3 divide-y divide-pedra-200">
+                        <div class="flex justify-between gap-4 py-2"><dt>Escola Bíblica Dominical</dt><dd class="font-bold tabular-nums">08:30</dd></div>
+                        <div class="flex justify-between gap-4 py-2"><dt>Culto de Celebração</dt><dd class="font-bold tabular-nums">10:00</dd></div>
+                    </dl>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Cultos -->
+    <section aria-labelledby="cultos" class="space-y-4">
+        <h2 id="cultos" class="titulo-secao">5. Cultos e horários</h2>
+        <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <li class="cartao flex gap-4">
+                <div class="flex w-20 shrink-0 flex-col items-center justify-center rounded-lg bg-fogo-50 py-2 text-fogo-700"><span class="text-xs font-bold uppercase">Domingo</span><span class="text-xl font-extrabold tabular-nums">08:30</span></div>
+                <div><h3 class="text-lg">Escola Bíblica Dominical</h3><p class="text-sm text-tinta-600">08:30 – 09:45 · Todas as idades</p></div>
+            </li>
+            <li class="cartao flex gap-4 border-t-4 border-t-fogo-600">
+                <div class="flex w-20 shrink-0 flex-col items-center justify-center rounded-lg bg-fogo-600 py-2 text-branco"><span class="text-xs font-bold uppercase">Domingo</span><span class="text-xl font-extrabold tabular-nums">10:00</span></div>
+                <div><h3 class="text-lg">Culto de Celebração e Adoração</h3><p class="text-sm text-tinta-600">10:00 – 12:00 · Geral e visitantes</p><span class="selo mt-2">Ideal para visitantes</span></div>
+            </li>
+            <li class="cartao flex gap-4">
+                <div class="flex w-20 shrink-0 flex-col items-center justify-center rounded-lg bg-fogo-50 py-2 text-fogo-700"><span class="text-xs font-bold uppercase">Quarta</span><span class="text-xl font-extrabold tabular-nums">18:00</span></div>
+                <div><h3 class="text-lg">Reunião de Oração e Intercessão</h3><p class="text-sm text-tinta-600">18:00 – 19:30 · Membros e intercessores</p></div>
+            </li>
+            <li class="cartao flex gap-4">
+                <div class="flex w-20 shrink-0 flex-col items-center justify-center rounded-lg bg-fogo-50 py-2 text-fogo-700"><span class="text-xs font-bold uppercase">Sexta</span><span class="text-xl font-extrabold tabular-nums">18:00</span></div>
+                <div><h3 class="text-lg">Estudo Bíblico e Doutrina</h3><p class="text-sm text-tinta-600">18:00 – 19:30 · Membros e líderes</p></div>
+            </li>
+            <li class="cartao flex gap-4">
+                <div class="flex w-20 shrink-0 flex-col items-center justify-center rounded-lg bg-fogo-50 py-2 text-fogo-700"><span class="text-xs font-bold uppercase">Sábado</span><span class="text-xl font-extrabold tabular-nums">15:30</span></div>
+                <div><h3 class="text-lg">Encontro da Juventude</h3><p class="text-sm text-tinta-600">15:30 – 17:30 · Adolescentes e jovens</p></div>
+            </li>
+            <li class="cartao flex gap-4">
+                <div class="flex w-20 shrink-0 flex-col items-center justify-center rounded-lg bg-tinta-900 py-2 text-branco"><span class="text-xs font-bold uppercase">Últ. sexta</span><span class="text-xl font-extrabold tabular-nums">21:00</span></div>
+                <div><h3 class="text-lg">Vigília de Louvor e Clamor</h3><p class="text-sm text-tinta-600">21:00 – 00:00 · Toda a congregação</p></div>
+            </li>
+        </ul>
+    </section>
+
+    <!-- 6. Ministérios -->
+    <section aria-labelledby="ministerios" class="space-y-4">
+        <h2 id="ministerios" class="titulo-secao">6. Ministérios</h2>
+        <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            <li class="cartao space-y-2"><span class="selo">Ação Social</span><h3 class="text-lg">Ação Social e Cuidado Comunitário</h3><p class="text-tinta-600">Apoio assistencial e educacional às famílias vulneráveis, incluindo a Escola Infantil Nova Esperança.</p><a class="link" href="#ministerios">Saber mais</a></li>
+            <li class="cartao space-y-2"><span class="selo">Ensino</span><h3 class="text-lg">Ensino e Escola Bíblica Dominical</h3><p class="text-tinta-600">Formar discípulos maduros e arraigados na Palavra de Deus.</p><a class="link" href="#ministerios">Saber mais</a></li>
+            <li class="cartao space-y-2"><span class="selo">Louvor</span><h3 class="text-lg">Louvor e Adoração Congregacional</h3><p class="text-tinta-600">Conduzir a congregação em adoração cristocêntrica e profunda reverência.</p><a class="link" href="#ministerios">Saber mais</a></li>
+            <li class="cartao space-y-2"><span class="selo">Juventude</span><h3 class="text-lg">Juventude Nova Esperança</h3><p class="text-tinta-600">Mobilizar a juventude para testemunhar Cristo nas escolas e universidades.</p><a class="link" href="#ministerios">Saber mais</a></li>
+            <li class="cartao space-y-2"><span class="selo">Diaconia</span><h3 class="text-lg">Diaconia e Recepção</h3><p class="text-tinta-600">Acolhimento fraterno e suporte logístico nas reuniões da igreja.</p><a class="link" href="#ministerios">Saber mais</a></li>
+        </ul>
+    </section>
+
+    <!-- 7. Rodapé -->
+    <section aria-labelledby="rodape" class="space-y-4">
+        <h2 id="rodape" class="titulo-secao">7. Rodapé</h2>
+        <div class="overflow-hidden rounded-cartao bg-tinta-900 text-pedra-300">
+            <div class="grid gap-8 p-6 sm:grid-cols-2 sm:p-10 lg:grid-cols-3">
+                <div><p class="text-lg font-extrabold text-branco uppercase">Igreja Missionária Nova Esperança</p><p class="mt-2">Uma igreja viva, proclamando esperança e servindo à comunidade em amor.</p></div>
+                <div><p class="font-bold text-branco">Onde estamos</p><p class="mt-2">Bairro Kifangondo, Província de Ícolo e Bengo, Angola.</p><p class="mt-2"><a class="font-semibold text-fogo-300 underline underline-offset-2" href="#rodape">Ver no mapa</a></p></div>
+                <div><p class="font-bold text-branco">Fale connosco</p><p class="mt-2">WhatsApp / Telefone: <strong class="text-branco">+244 930 561 688</strong></p><p class="mt-4"><a class="btn-primario" href="#rodape">Conversar no WhatsApp</a></p></div>
+            </div>
+            <p class="border-t border-tinta-800 px-6 py-4 text-sm sm:px-10">© 2026 Igreja Missionária Nova Esperança (IMNE).</p>
+        </div>
+    </section>
+</main>
+</body>
+</html>
