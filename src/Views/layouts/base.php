@@ -20,6 +20,12 @@ declare(strict_types=1);
 $lang = (string) ($app['lang'] ?? 'pt-AO');
 $siteName = (string) ($app['name'] ?? 'Igreja Missionária Nova Esperança');
 $shortName = (string) ($app['short_name'] ?? 'IMNE');
+$siteUrl = rtrim((string) ($app['site_url'] ?? 'https://imne.ao'), '/');
+$ogImagePath = (string) ($app['og_image'] ?? '/assets/img/og-default.jpg');
+$canonicalPath = $currentPath === '/' || $currentPath === '' ? '/' : $currentPath;
+$canonicalUrl = $siteUrl . ($canonicalPath === '/' ? '/' : $canonicalPath);
+$ogImageUrl = str_starts_with($ogImagePath, 'http') ? $ogImagePath : $siteUrl . $ogImagePath;
+$fullTitle = $pageTitle . ' | ' . $shortName;
 
 // Cache busting do CSS compilado: a versão muda sempre que o arquivo é recompilado.
 $cssFile = dirname(__DIR__, 3) . '/public/assets/css/app.css';
@@ -30,8 +36,20 @@ $cssVersion = is_file($cssFile) ? (string) filemtime($cssFile) : '0';
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?= $e($pageTitle) ?> | <?= $e($shortName) ?></title>
+    <title><?= $e($fullTitle) ?></title>
     <meta name="description" content="<?= $e($pageDescription) ?>">
+    <link rel="canonical" href="<?= $e($canonicalUrl) ?>">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="<?= $e($siteName) ?>">
+    <meta property="og:locale" content="pt_AO">
+    <meta property="og:title" content="<?= $e($fullTitle) ?>">
+    <meta property="og:description" content="<?= $e($pageDescription) ?>">
+    <meta property="og:url" content="<?= $e($canonicalUrl) ?>">
+    <meta property="og:image" content="<?= $e($ogImageUrl) ?>">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="<?= $e($fullTitle) ?>">
+    <meta name="twitter:description" content="<?= $e($pageDescription) ?>">
+    <meta name="twitter:image" content="<?= $e($ogImageUrl) ?>">
     <meta name="theme-color" content="#C8201D">
     <link rel="icon" href="/assets/img/logo-imne.svg" type="image/svg+xml">
     <link rel="stylesheet" href="/assets/css/app.css?v=<?= $e($cssVersion) ?>">

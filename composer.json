@@ -22,7 +22,8 @@
     "scripts": {
         "test": "phpunit",
         "serve": "php -S 127.0.0.1:8080 -t public public/index.php",
-        "images": "php bin/otimizar-imagens.php"
+        "images": "php bin/otimizar-imagens.php",
+        "og-image": "php bin/gerar-og-image.php"
     },
     "config": {
         "sort-packages": true

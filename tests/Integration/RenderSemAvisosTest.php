@@ -85,6 +85,6 @@ final class RenderSemAvisosTest extends TestCase
         }
 
         self::assertStringStartsWith('<!DOCTYPE html>', $html);
-        self::assertStringEndsWith("</html>\n", $html);
+        self::assertMatchesRegularExpression('/<\/html>\r?\n\z/', $html);
     }
 }

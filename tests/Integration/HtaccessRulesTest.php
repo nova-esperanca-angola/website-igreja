@@ -33,7 +33,7 @@ final class HtaccessRulesTest extends TestCase
         self::assertMatchesRegularExpression('/RewriteRule\s+.*public\/\$1/i', $content);
     }
 
-    public function testPublicHtaccessConfiguresCleanUrlsAndFrontController(): void
+    public function testPublicHtaccessConfiguresCleanUrlsFrontControllerHttpsAndCompression(): void
     {
         $publicHtaccessPath = $this->projectRoot . '/public/.htaccess';
         self::assertFileExists($publicHtaccessPath);
@@ -59,7 +59,13 @@ final class HtaccessRulesTest extends TestCase
         // Fallback para Front Controller preservando query strings
         self::assertMatchesRegularExpression('/RewriteRule\s+\^\.\*\$\s+index\.php\s+\[QSA,L\]/i', $content);
 
-        // Bloco de Fase 7 deve estar apenas comentado para nao quebrar desenvolvimento HTTP local
-        self::assertDoesNotMatchRegularExpression('/^\s*RewriteCond\s+%\{HTTPS\}\s+!=on/m', $content);
+        // Fase 7: HTTPS obrigatório (php -S local ignora .htaccess)
+        self::assertMatchesRegularExpression('/^\s*RewriteCond\s+%\{HTTPS\}\s+!=on/m', $content);
+        self::assertMatchesRegularExpression('/RewriteRule\s+\^\s+https:\/\/%\{HTTP_HOST\}%\{REQUEST_URI\}/i', $content);
+
+        // Fase 7: compressão Gzip/Deflate
+        self::assertStringContainsString('mod_deflate.c', $content);
+        self::assertStringContainsString('DEFLATE text/html', $content);
+        self::assertStringContainsString('DEFLATE text/css', $content);
     }
 }

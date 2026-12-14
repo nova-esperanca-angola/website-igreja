@@ -183,7 +183,7 @@ A aplicação utiliza o padrão **Front Controller** (`public/index.php`) combin
    - Normaliza barras finais (*trailing slash*) com `301` para URLs que não sejam diretórios físicos.
    - Permite pass-through direto para arquivos estáticos reais (`-f`, `-d`) em `public/assets/`.
    - Roteia todas as demais URLs para `index.php` preservando query strings (`[QSA,L]`).
-   - Mantém bloco comentado reservado para ativação de HTTPS obrigatório na Fase 7 (`#7`).
+   - Força HTTPS (`RewriteCond %{HTTPS}`) e compressão Gzip/Deflate (WDLC Fase 7 — ver [docs/deploy-hostinger.md](deploy-hostinger.md)).
 
 ### 6.2 Política de Respostas HTTP no `Router` PHP
 Além do `.htaccess`, o `Router` PHP aplica defesas em profundidade (especialmente úteis no servidor embutido `php -S` em desenvolvimento local):

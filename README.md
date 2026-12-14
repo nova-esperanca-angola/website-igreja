@@ -14,7 +14,7 @@ Site institucional oficial da **Igreja Missionária Nova Esperança** sediada no
 | **4** | [#4](https://github.com/nova-esperanca-angola/website-igreja/issues/4) | Produção de Textos Institucionais e Otimização de Imagens (WebP) | ✅ Concluído |
 | **5** | [#5](https://github.com/nova-esperanca-angola/website-igreja/issues/5) | Implementação dos Templates Modulares em PHP 8.2+ | ✅ Concluído |
 | **6** | [#6](https://github.com/nova-esperanca-angola/website-igreja/issues/6) | Testes de Performance em Rede Móvel 3G e Validação PHP 8.x | ⏳ A Iniciar |
-| **7** | [#7](https://github.com/nova-esperanca-angola/website-igreja/issues/7) | Setup de Deploy Automatizado no hPanel da Hostinger e SSL | ⏳ A Iniciar |
+| **7** | [#7](https://github.com/nova-esperanca-angola/website-igreja/issues/7) | Setup de Deploy Automatizado no hPanel da Hostinger e SSL | ✅ Concluído |
 
 ---
 
@@ -40,6 +40,11 @@ Site institucional oficial da **Igreja Missionária Nova Esperança** sediada no
 ### Fase 5 — Templates Modulares PHP
 - [Partials: cabeçalho, navegação, rodapé e componentes](src/Views/partials/)
 - [Contacto por WhatsApp sem formulário](src/Support/WhatsApp.php) (a igreja não tem e-mail)
+
+### Fase 7 — Deploy Hostinger e SEO
+- [Deploy automatizado, SSL, Open Graph, sitemap/robots](docs/deploy-hostinger.md)
+- Produção: [https://imne.ao](https://imne.ao/)
+- Workflow: [`.github/workflows/ci-deploy.yml`](.github/workflows/ci-deploy.yml)
 
 ---
 
