@@ -32,13 +32,13 @@ O portal institucional da IMNE está pronto em PHP 8.2+, mas `imne.ao` ainda ser
 
 ## Critérios de aceite
 
-- [ ] `https://imne.ao/` devolve HTML do portal (não a página padrão Hostinger).
-- [ ] `http://imne.ao/` redireciona para HTTPS (CDN e/ou `.htaccess`).
-- [ ] Cabeçalhos de resposta incluem compressão (`Content-Encoding: gzip` ou equivalente) para HTML/CSS quando o cliente aceita.
-- [ ] HTML inclui `og:title`, `og:description`, `og:image`, `og:url` com URLs absolutas `https://imne.ao/...`.
-- [ ] `https://imne.ao/robots.txt` e `https://imne.ao/sitemap.xml` acessíveis.
-- [ ] Push em `main` dispara o workflow; job de deploy chama o script SSH na Hostinger.
-- [ ] `composer test` passa localmente (inclui asserts de Fase 7).
+- [x] `https://imne.ao/` devolve HTML do portal (não a página padrão Hostinger).
+- [x] `http://imne.ao/` redireciona para HTTPS (CDN e/ou `.htaccess`).
+- [x] Cabeçalhos de resposta incluem compressão (`Content-Encoding: gzip` ou equivalente) para HTML/CSS quando o cliente aceita.
+- [x] HTML inclui `og:title`, `og:description`, `og:image`, `og:url` com URLs absolutas `https://imne.ao/...`.
+- [x] `https://imne.ao/robots.txt` e `https://imne.ao/sitemap.xml` acessíveis.
+- [x] Push em `main` dispara o workflow; job de deploy chama o script SSH na Hostinger.
+- [x] `composer test` passa localmente (inclui asserts de Fase 7).
 
 ## Contratos
 
