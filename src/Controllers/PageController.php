@@ -109,6 +109,7 @@ final class PageController
         return $this->renderTemplate($layoutFile, [
             'app' => $this->appConfig,
             'navRoutes' => $this->navRoutes,
+            'dados' => $this->institutionalData(),
             'pageTitle' => $pageTitle,
             'pageDescription' => $pageDescription,
             'currentPath' => $currentPath,

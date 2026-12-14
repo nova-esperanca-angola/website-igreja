@@ -33,11 +33,11 @@ flowchart TD
     Sobre["/sobre — História, Declaração de Fé e Liderança"]
     Cultos["/cultos — Horários e Endereço"]
     Ministerios["/ministerios — Departamentos e Atividades"]
-    Escola["/escola-infantil — Escola Infantil Nova Esperança"]
+    Escola["/escola-infantil — Escola Cristã Nova Esperança"]
     Contribuir["/contribuir — Dízimos, Ofertas e Apoio Missionário"]
-    Contato["/contato — Formulário e Localização"]
+    Contato["/contato — WhatsApp e Localização"]
 
-    PortalEscola["Portal Externo: escola.novaesperanca.ao"]
+    PortalEscola["Portal Externo: social.imne.ao"]
     PortalDiag["Portal Externo: diagnostico.novaesperanca.ao"]
     WhatsApp["WhatsApp Oficial: +244 930 561 688"]
     Mapas["Google Maps / OpenStreetMap (Kifangondo)"]
@@ -66,11 +66,11 @@ Fonte única da verdade em código: [`src/Config/routes.php`](../src/Config/rout
 | `/sobre` | `GET`, `HEAD` | `sobre` | `Sobre a Igreja \| IMNE` | `pages/sobre.php` | Sim | Secundário + Primário |
 | `/cultos` | `GET`, `HEAD` | `cultos` | `Cultos e Horários \| IMNE` | `pages/cultos.php` | Sim | Primário |
 | `/ministerios` | `GET`, `HEAD` | `ministerios` | `Ministérios \| IMNE` | `pages/ministerios.php` | Sim | Primário |
-| `/escola-infantil` | `GET`, `HEAD` | `escola_infantil` | `Escola Infantil Nova Esperança \| IMNE` | `pages/escola-infantil.php` | Sim *(Destaque)* | Secundário + Primário |
+| `/escola-infantil` | `GET`, `HEAD` | `escola_infantil` | `Escola Cristã Nova Esperança \| IMNE` | `pages/escola-infantil.php` | Sim *(Destaque)* | Secundário + Primário |
 | `/contribuir` | `GET`, `HEAD` | `contribuir` | `Contribuir \| IMNE` | `pages/contribuir.php` | Sim | Primário + Secundário |
-| `/contato` | `GET`, `HEAD` | `contato` | `Contato e Localização \| IMNE` | `pages/contato.php` | Sim | Primário + Secundário |
+| `/contato` | `GET`, `HEAD` | `contato` | `Contacto e Localização \| IMNE` | `pages/contato.php` | Sim | Primário + Secundário |
 
-> **Nota sobre `POST /contato`:** O formulário com validação CSRF previsto para a **Fase 5 (Issue #5)** dependia de envio SMTP para um e-mail da igreja; como a igreja não tem e-mail, o destino das mensagens (por exemplo, encaminhamento para WhatsApp) deve ser redefinido nessa fase. Até lá, qualquer método HTTP diferente de `GET`/`HEAD` sobre rotas válidas retorna `405 Method Not Allowed` com o cabeçalho `Allow: GET, HEAD`.
+> **Sem formulário (decisão da Fase 5, Issue #5):** a igreja não tem e-mail, por isso o portal não tem formulário de contacto, SMTP nem CSRF. Os pedidos de oração, visita e informações seguem pelo WhatsApp `+244 930 561 688` em botões com a mensagem já escrita (`src/Support/WhatsApp.php`); nada é enviado nem guardado no servidor. Qualquer método HTTP diferente de `GET`/`HEAD` retorna `405 Method Not Allowed` com o cabeçalho `Allow: GET, HEAD`.
 
 ---
 
@@ -80,13 +80,13 @@ Esta estrutura serve de insumo direto para o Style Guide/Wireframes (Fase 3), Pr
 
 | Rota | Blocos / Seções Planejados | Chamadas para Ação (CTAs) |
 | :--- | :--- | :--- |
-| **`/`** | Hero com lema institucional (Jr 29:11 / Hb 6:19); Próximos Cultos em destaque; Resumo dos Ministérios; Banner de destaque da Escola Infantil; Acesso rápido à localização e WhatsApp. | `Ver Horários dos Cultos` (`/cultos`), `Conhecer a Escola Infantil` (`/escola-infantil`), `Falar no WhatsApp`. |
+| **`/`** | Hero com lema institucional (Jr 29:11 / Hb 6:19); Próximos Cultos em destaque; Resumo dos Ministérios; Banner de destaque da Escola Cristã Nova Esperança; Acesso rápido à localização e WhatsApp. | `Ver Horários dos Cultos` (`/cultos`), `Conhecer a Escola Cristã` (`/escola-infantil`), `Apadrinhar uma criança` (`https://social.imne.ao/`). |
 | **`/sobre`** | História da IMNE e associação à Convenção Batista Nacional (CBN - Brasil); Missão, Visão e Valores; Declaração de Fé (6 pilares doutrinários); Liderança Pastoral (Pr. Salvador Adão). | `Participar de um Culto` (`/cultos`), `Entrar em Contato` (`/contato`). |
-| **`/cultos`** | Grade semanal completa (Domingo EBD 08:30, Culto 10:00, Quarta 18:00, Sexta 18:00, Sábado Juventude 15:30, Última Sexta Vigília 21:00); Endereço em Kifangondo; Orientações de candongueiro/táxi; Links leves para Google Maps e OpenStreetMap (sem iframe pesado). | `Abrir Rota no Google Maps`, `Abrir no OpenStreetMap`, `Tirar Dúvidas no WhatsApp`. |
-| **`/ministerios`** | Cards dos 5 ministérios ativos (Ação Social, Ensino/EBD, Louvor e Adoração, Juventude Nova Esperança, Diaconia e Recepção) com propósito e atividades. | `Quero Servir / Participar` (`/contato`), `Apoiar a Escola Infantil` (`/escola-infantil`). |
-| **`/escola-infantil`** | Apresentação resumida da Escola Infantil Nova Esperança no Bairro Kifangondo (atendimento integral de 2 a 5 anos); Relação institucional como mantenedora; Referência ao Observatório do Diagnóstico Educacional de Luanda. | **CTA Principal Externo:** `Acessar Portal da Escola Infantil` (`https://escola.novaesperanca.ao`), `Apoiar Financeiramente` (`/contribuir`). |
-| **`/contribuir`** | Princípio bíblico de mordomia e transparência; Orientações para Dízimos e Ofertas locais; Canal dedicado para Parcerias Missionárias Internacionais e diáspora (WhatsApp `+244 930 561 688`). | `Falar com a Secretaria / Missões` (`/contato`), `Conhecer a Escola Infantil` (`/escola-infantil`). |
-| **`/contato`** | Telefone/WhatsApp `+244 930 561 688` (a igreja não tem e-mail); Redes sociais e links de localização. | `Abrir WhatsApp`, `Ver Localização`. |
+| **`/cultos`** | Grade semanal (Domingo 09:00–13:00, Terça e Quinta 18:00–20:00, confirmada pelo pastor); Endereço em Kifangondo; Link leve para Google Maps (sem iframe pesado). | `Abrir no mapa`, `Pedir indicações` (WhatsApp). |
+| **`/ministerios`** | Cards dos 6 ministérios activos (Acção Social, Ensino/EBD, Louvor e Adoração, Coral das Mamãs, Juventude Nova Esperança, Diaconia e Recepção) com propósito e actividades; Banner da Escola. | `Quero servir num ministério` (`/contato`), `Apadrinhar uma criança` (`https://social.imne.ao/`). |
+| **`/escola-infantil`** | Apresentação da Escola Cristã Nova Esperança no Bairro Kifangondo (da iniciação à 4ª classe, merenda diária, gestão transparente); Relação institucional como mantenedora. | **CTA Principal Externo:** `Apadrinhar uma criança` (`https://social.imne.ao/`), `Contribuir pela igreja` (`/contribuir`), `Agendar uma visita` (WhatsApp). |
+| **`/contribuir`** | Princípio bíblico de mordomia e transparência; Orientações para Dízimos e Ofertas locais; Canal dedicado para Parcerias Missionárias Internacionais e diáspora (WhatsApp `+244 930 561 688`). | `Falar com a Secretaria / Missões` (`/contato`), `Conhecer a Escola Cristã` (`/escola-infantil`). |
+| **`/contato`** | Telefone/WhatsApp `+244 930 561 688` (a igreja não tem e-mail, sem formulário); Pedidos por WhatsApp com mensagem pré-escrita (oração, visita, informações); Morada, mapa e horários. | `Enviar pelo WhatsApp` (×3), `Abrir no mapa`, `Pedir indicações`. |
 
 ---
 
@@ -94,11 +94,11 @@ Esta estrutura serve de insumo direto para o Style Guide/Wireframes (Fase 3), Pr
 
 ### 4.1 Público Primário — Comunidade Local (Bairro Kifangondo / Ícolo e Bengo, 3G)
 - **Fluxo 1 (Visitante procurando culto):** `/` → `/cultos` → Link nativo do Google Maps / OpenStreetMap.
-- **Fluxo 2 (Pedido de oração ou atendimento pastoral):** `/` → `/contato` → Botão direto WhatsApp `+244 930 561 688`.
+- **Fluxo 2 (Pedido de oração ou atendimento pastoral):** `/` → `/contato` → Botão "Pedido de oração" (WhatsApp `+244 930 561 688` com texto pré-escrito).
 - **Fluxo 3 (Engajamento de membro/jovem):** `/` → `/ministerios` → `/contato`.
 
 ### 4.2 Público Secundário — Parceiros Missionários e Diáspora (Desktop / Banda Larga)
-- **Fluxo 4 (Validação institucional e doutrinária):** `/` → `/sobre` → `/escola-infantil` → `https://escola.novaesperanca.ao`.
+- **Fluxo 4 (Validação institucional e doutrinária):** `/` → `/sobre` → `/escola-infantil` → `https://social.imne.ao/`.
 - **Fluxo 5 (Apoio missionário):** `/` → `/contribuir` → `/contato` (WhatsApp `+244 930 561 688`).
 
 ---
@@ -142,10 +142,22 @@ website-igreja/
 │   │   ├── Response.php          # Value Object imutável de resposta HTTP
 │   │   ├── Route.php             # Value Object imutável de contrato de rota
 │   │   └── Router.php            # Despacho de rotas, redirecionamentos 301 e segurança de path
+│   ├── Support/
+│   │   └── WhatsApp.php          # [Fase 5] Ligações wa.me com mensagem pré-escrita (substitui o formulário)
 │   └── Views/
-│       ├── layouts/base.php      # Layout base mobile-first (cabeçalho, menu, rodapé) — Fase 3
+│       ├── layouts/base.php      # Layout base: <head>, header, <main> e footer
 │       ├── errors/               # Templates de erro HTTP (404.php, 405.php)
-│       ├── partials/foto.php     # [Fase 4] Fotografia responsiva (srcset, lazy, alt)
+│       ├── partials/             # [Fase 5] Componentes reutilizáveis
+│       │   ├── header.php        #   Cabeçalho fixo, logótipo e atalho "Saltar para o conteúdo"
+│       │   ├── navbar.php        #   Navegação principal (progressive enhancement do menu)
+│       │   ├── footer.php        #   Rodapé institucional
+│       │   ├── cabecalho-pagina.php  # Sobretítulo, H1, descrição e foto de destaque
+│       │   ├── cartao-culto.php  #   Cartão de horário semanal
+│       │   ├── cartao-ministerio.php # Cartão de ministério
+│       │   ├── banner-escola.php #   Destaque da Escola Cristã Nova Esperança
+│       │   ├── botoes-whatsapp.php   # Pedidos por WhatsApp com texto pré-escrito
+│       │   ├── local-encontro.php    # Morada, mapa e horários
+│       │   └── foto.php          #   [Fase 4] Fotografia responsiva (srcset, lazy, alt)
 │       └── pages/                # Views das 7 rotas institucionais
 └── tests/
     ├── Unit/                     # Testes de rotas, Request e Router

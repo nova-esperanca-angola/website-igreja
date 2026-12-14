@@ -20,7 +20,7 @@ Quando o pastor aprovar, alterar `mensagem_pastoral.estado` para `"aprovado"` e 
 ### Âmbito do conteúdo da JAMI
 O nome da esposa do pastor, **Juliana**, usado na legenda e no `alt` da foto de família, vem da página da JAMI ("Salvador e Juliana"); a liderança pastoral formal continua a ser exclusivamente o Pr. Salvador Adão.
 
-Por decisão do projecto, da página da JAMI só se usam a **Visão** e a **Missão do Projecto**, em texto próprio (paráfrase) e com ligação para a fonte. O nome da igreja, a liderança (exclusivamente o Pr. Salvador Adão) e a Escola Infantil mantêm-se conforme os dados canónicos. Nenhuma imagem da JAMI foi copiada.
+Por decisão do projecto, da página da JAMI só se usam a **Visão** e a **Missão do Projecto**, em texto próprio (paráfrase) e com ligação para a fonte. O nome da igreja, a liderança (exclusivamente o Pr. Salvador Adão) e a Escola Cristã Nova Esperança mantêm-se conforme os dados canónicos. Nenhuma imagem da JAMI foi copiada.
 
 ---
 

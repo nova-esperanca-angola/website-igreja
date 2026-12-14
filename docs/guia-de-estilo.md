@@ -161,7 +161,7 @@ Sem JavaScript: a lista aparece sempre aberta (progressive enhancement).
 ```text
 ┌──────────────────────────────────────────────────────────────────────┐
 │ [▲✝] IGREJA MISSIONÁRIA / NOVA ESPERANÇA                             │
-│ Início  Sobre  Cultos  Ministérios  [Escola Infantil]  Contribuir  Contato │
+│ Início  Sobre  Cultos  Ministérios  [Escola Cristã]  Contribuir  Contacto  │
 ├──────────────────────────────────────────────────────────────────────┤
 │  BAIRRO KIFANGONDO · ÍCOLO E BENGO          ┏━━━━━━━━━━━━━━━━━━━━━━┓ │
 │  Igreja Missionária                         ┃ Todos os domingos    ┃ │

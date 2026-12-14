@@ -9,6 +9,7 @@ declare(strict_types=1);
  * @var callable(string, array<string, mixed>): string $partial
  */
 $fotos = array_column($dados['galeria'] ?? [], null, 'slug');
+$escola = $dados['projetos_vinculados'][0] ?? [];
 
 // Blocos editoriais: cada fotografia acompanha uma mensagem e um caminho para o visitante.
 $destaques = [
@@ -24,9 +25,9 @@ $destaques = [
         'foto' => 'coral-infantil-celebracao',
         'sobretitulo' => 'Infância',
         'titulo' => 'As crianças no centro',
-        'texto' => 'Na Escola Bíblica Dominical e na Escola Infantil Nova Esperança, cuidamos das crianças do Bairro Kifangondo com ensino, nutrição e muito amor.',
+        'texto' => 'Na Escola Bíblica Dominical e na Escola Cristã Nova Esperança, cuidamos das crianças do Bairro Kifangondo com ensino, merenda diária e muito amor.',
         'link' => '/escola-infantil',
-        'rotulo' => 'Conhecer a Escola Infantil',
+        'rotulo' => 'Conhecer a Escola Cristã',
     ],
 ];
 ?>
@@ -79,3 +80,7 @@ $destaques = [
         </div>
     </section>
 <?php endforeach; ?>
+
+<?php if ($escola !== []): ?>
+    <?= $partial('banner-escola', ['escola' => $escola, 'comLinkInterno' => false]) ?>
+<?php endif; ?>

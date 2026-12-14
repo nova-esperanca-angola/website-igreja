@@ -196,7 +196,61 @@ final class FrontControllerTest extends TestCase
         );
 
         self::assertSame(200, $response->statusCode);
-        self::assertStringContainsString('https://escola.novaesperanca.ao', $response->body);
+        self::assertStringContainsString('Escola Cristã Nova Esperança', $response->body);
+        self::assertStringContainsString('href="https://social.imne.ao/"', $response->body);
+        self::assertStringContainsString('da iniciação à 4ª classe', $response->body);
+        self::assertStringNotContainsString('escola.novaesperanca.ao', $response->body, 'O portal antigo não existe.');
+    }
+
+    public function testSchoolBannerHighlightsSponsorshipOnHomeAndMinisterios(): void
+    {
+        foreach (['/', '/ministerios'] as $path) {
+            $body = $this->router->dispatch(
+                Request::fromGlobals(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => $path])
+            )->body;
+
+            self::assertStringContainsString('id="titulo-banner-escola"', $body, "Banner da Escola em falta em {$path}.");
+            self::assertStringContainsString('Apadrinhar uma criança', $body);
+            self::assertMatchesRegularExpression('#href="https://social\.imne\.ao/"[^>]*target="_blank"#', $body);
+        }
+    }
+
+    public function testMinisteriosListsAllMinistriesIncludingCoralDasMamas(): void
+    {
+        $body = $this->router->dispatch(
+            Request::fromGlobals(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => '/ministerios'])
+        )->body;
+
+        foreach (['Acção Social', 'Escola Bíblica Dominical', 'Louvor e Adoração', 'Coral das Mamãs', 'Juventude Nova Esperança', 'Diaconia'] as $nome) {
+            self::assertStringContainsString($nome, $body);
+        }
+        self::assertSame(6, substr_count($body, 'id="ministerio-'));
+        self::assertStringNotContainsString('aos sábados', $body, 'Dia da Juventude por confirmar com o pastor.');
+        self::assertStringContainsString('coral-das-mamas-960.webp', $body);
+    }
+
+    public function testContactPageOffersPrefilledWhatsAppRequestsInsteadOfForm(): void
+    {
+        $body = $this->router->dispatch(
+            Request::fromGlobals(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => '/contato'])
+        )->body;
+
+        self::assertSame(3, substr_count($body, 'data-pedido="'));
+        self::assertStringContainsString('https://wa.me/244930561688?text=Ol%C3%A1%21%20Gostaria%20de%20deixar%20um%20pedido%20de%20ora%C3%A7%C3%A3o', $body);
+        self::assertStringContainsString('href="tel:+244930561688"', $body);
+        self::assertStringContainsString('Horários dos cultos', $body);
+    }
+
+    public function testNoPageContainsAForm(): void
+    {
+        foreach (['/', '/sobre', '/cultos', '/ministerios', '/escola-infantil', '/contribuir', '/contato'] as $path) {
+            $body = $this->router->dispatch(
+                Request::fromGlobals(['REQUEST_METHOD' => 'GET', 'REQUEST_URI' => $path])
+            )->body;
+
+            self::assertStringNotContainsString('<form', $body, "Sem formulário por decisão do projecto ({$path}).");
+            self::assertStringNotContainsString('<input', $body);
+        }
     }
 
     public function testNotFoundPageEscapesMaliciousRequestedPath(): void

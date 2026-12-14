@@ -43,7 +43,7 @@
     "titulo": "Uma palavra do nosso pastor",
     "paragrafos": [
       "Graça e paz! É com alegria que o recebemos na Igreja Missionária Nova Esperança. Seja qual for a sua história, aqui encontrará uma família que procura viver o Evangelho de Jesus Cristo com simplicidade, alegria e amor ao próximo.",
-      "No Bairro Kifangondo, temos visto Deus cumprir a promessa de Jeremias 29:11: Ele tem para nós pensamentos de paz, para nos dar um futuro e uma esperança. Essa esperança anima os nossos cultos, a Escola Bíblica Dominical, o trabalho com a juventude e o cuidado com as crianças da Escola Infantil Nova Esperança.",
+      "No Bairro Kifangondo, temos visto Deus cumprir a promessa de Jeremias 29:11: Ele tem para nós pensamentos de paz, para nos dar um futuro e uma esperança. Essa esperança anima os nossos cultos, a Escola Bíblica Dominical, o trabalho com a juventude e o cuidado com as crianças da Escola Cristã Nova Esperança.",
       "Acreditamos que a fé se vive de mãos dadas: na oração, no estudo da Palavra e no serviço às famílias que mais precisam. Por isso, cada actividade da igreja é uma oportunidade para acolher, ensinar e servir.",
       "Venha visitar-nos num domingo, às 09:00, ou fale connosco pelo WhatsApp. Teremos todo o gosto em conhecê-lo, orar consigo e caminhar consigo na fé."
     ],
@@ -85,7 +85,7 @@
       "proposito": "Expressar o amor de Cristo através do apoio assistencial e educacional às famílias vulneráveis do Bairro Kifangondo e arredores.",
       "atividades": [
         "Distribuição de cabazes de alimentos e apoio de emergência",
-        "Apoio operacional e de manutenção à Escola Infantil Nova Esperança",
+        "Apoio operacional e de manutenção à Escola Cristã Nova Esperança",
         "Campanhas comunitárias de saúde básica com o apoio de voluntários"
       ],
       "lideranca_responsavel": "Supervisão Pastoral / Equipa de Acção Social"
@@ -113,11 +113,24 @@
       "lideranca_responsavel": "Supervisão Pastoral / Grupo de Louvor"
     },
     {
+      "slug": "coral-das-mamas",
+      "nome": "Coral das Mamãs",
+      "proposito": "Grupo coral das mães e senhoras da igreja, ao serviço do louvor nos cultos e nas celebrações da comunidade.",
+      "atividades": [
+        "Participação no louvor dos cultos de domingo",
+        "Ensaios regulares de canto coral",
+        "Apresentações em celebrações especiais da igreja"
+      ],
+      "lideranca_responsavel": "Supervisão Pastoral / Mamãs da igreja",
+      "foto": "coral-das-mamas",
+      "provisorio": true
+    },
+    {
       "slug": "juventude",
       "nome": "Juventude Nova Esperança",
       "proposito": "Mobilizar a juventude para testemunhar de Cristo na sociedade, nas escolas e nas universidades.",
       "atividades": [
-        "Reuniões temáticas aos sábados",
+        "Reuniões temáticas da juventude",
         "Acções evangelísticas em praças e bairros",
         "Acampamentos e conferências anuais de jovens"
       ],
@@ -141,7 +154,7 @@
     "municipio": "Ícolo e Bengo",
     "bairro": "Kifangondo",
     "rua": "Bairro Kifangondo",
-    "referencia": "Bairro Kifangondo (Igreja e Escola Infantil no mesmo bairro), próximo ao entroncamento viário de Kifangondo / Rio Bengo",
+    "referencia": "Bairro Kifangondo (Igreja e Escola Cristã no mesmo bairro), próximo ao entroncamento viário de Kifangondo / Rio Bengo",
     "coordenadas": {
       "latitude": -8.761,
       "longitude": 13.415
@@ -208,17 +221,19 @@
       "dispositivos_predominantes": "Desktop, laptops e tablets",
       "prioridades": [
         "Validação da confissão de fé e transparência institucional",
-        "Informações de apoio e apadrinhamento para a Escola Infantil",
+        "Informações de apoio e apadrinhamento para a Escola Cristã Nova Esperança",
         "Canais para doações e envio de ofertas missionárias"
       ]
     }
   },
   "projetos_vinculados": [
     {
-      "nome": "Escola Infantil Nova Esperança",
-      "tipo": "Projecto Socioeducacional e Creche Comunitária",
-      "descricao": "Iniciativa mantida pela IMNE dedicada ao desenvolvimento integral, à nutrição e ao ensino pré-escolar de crianças vulneráveis, situada no mesmo bairro (Kifangondo).",
-      "url_portal": "https://escola.novaesperanca.ao",
+      "nome": "Escola Cristã Nova Esperança",
+      "tipo": "Escola comunitária cristã (da iniciação à 4ª classe)",
+      "descricao": "Iniciativa comunitária mantida pela IMNE no Bairro Kifangondo (Município do Sequele, Ícolo e Bengo), que oferece ensino da iniciação à 4ª classe e merenda escolar diária às crianças do bairro, com gestão transparente e prestação pública de contas.",
+      "chamada": "Com o seu apadrinhamento, cada criança de Kifangondo recebe merenda diária, material escolar e um lugar seguro para aprender.",
+      "url_portal": "https://social.imne.ao/",
+      "fonte": "https://social.imne.ao/ (consultado em 14/12/2026)",
       "repositorio": "nova-esperanca-angola/projeto-social-escola"
     },
     {

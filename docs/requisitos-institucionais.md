@@ -17,7 +17,7 @@
 
 A **Igreja Missionária Nova Esperança (IMNE)** é uma comunidade cristã batista com sede em Luanda, capital de Angola. A igreja é **associada à Convenção Batista Nacional (CBN) no Brasil**, compartilhando dos mesmos princípios bíblicos, doutrinários e da mesma visão missionária. Fundada com a missão de proclamar o Evangelho de Jesus Cristo, promover o discipulado bíblico e servir à comunidade local por meio de ações práticas de amor cristão, acolhimento e transformação social.
 
-Além de suas atividades de culto e assistência espiritual, a IMNE é a mantenedora da **Escola Infantil Nova Esperança**, uma iniciativa socioeducacional comunitária voltada para o acolhimento, nutrição e educação de crianças na primeira infância em Luanda.
+Além de suas atividades de culto e assistência espiritual, a IMNE é a mantenedora da **Escola Cristã Nova Esperança** ([social.imne.ao](https://social.imne.ao/)), uma escola comunitária no Bairro Kifangondo que oferece ensino da iniciação à 4ª classe e merenda escolar diária.
 
 ### 1.1 Lema Institucional
 > *"Uma igreja viva, proclamando esperança e servindo à comunidade em amor."* (Base bíblica: Jeremias 29:11 / Hebreus 6:19)
@@ -87,8 +87,8 @@ Todos os encontros presenciais ocorrem no templo sede da igreja no Bairro Kifang
 
 ## 5. Ministérios Ativos
 
-### 5.1 Ministério de Ação Social e Integração com a Escola Infantil
-- **Propósito:** Apoiar famílias em situação de vulnerabilidade nutricional e econômica em Luanda, com ênfase no sustento e acompanhamento pedagógico da **Escola Infantil Nova Esperança**.
+### 5.1 Ministério de Ação Social e Integração com a Escola Cristã
+- **Propósito:** Apoiar famílias em situação de vulnerabilidade nutricional e econômica no Bairro Kifangondo, com ênfase no sustento e acompanhamento pedagógico da **Escola Cristã Nova Esperança**.
 - **Atividades:** Distribuição de cestas de alimentos básicos, encaminhamento médico em parceria com clínicas voluntárias e apoio direto à manutenção física e material da creche/escola infantil.
 
 ### 5.2 Ministério de Ensino e Discipulado (EBD)
@@ -115,7 +115,7 @@ Todos os encontros presenciais ocorrem no templo sede da igreja no Bairro Kifang
 - **País:** Angola
 - **Província:** Ícolo e Bengo
 - **Município / Região:** Ícolo e Bengo
-- **Bairro:** Kifangondo (*a Igreja e a Escola Infantil Nova Esperança estão situadas no mesmo bairro*)
+- **Bairro:** Kifangondo (*a Igreja e a Escola Cristã Nova Esperança estão situadas no mesmo bairro*)
 - **Rua / Endereço:** Bairro Kifangondo
 - **Ponto de Referência Local:** Bairro Kifangondo, próximo ao eixo rodoviário de Kifangondo (entroncamento Luanda – Cacuaco – Bengo / proximidades do Rio Bengo).
 - **Coordenadas Geográficas:**  
@@ -160,7 +160,7 @@ Para atender tanto à congregação local quanto a parceiros no exterior, os can
 - **Perfil:** Igrejas parceiras em países de língua portuguesa (Brasil, Portugal, Moçambique), organizações missionárias internacionais e doadores da diáspora angolana no exterior.
 - **Necessidades no Portal:**
   - Conhecer a seriedade doutrinária, história e corpo de liderança da denominação.
-  - Obter informações transparentes sobre os projetos sociais mantidos pela igreja, com destaque para a **Escola Infantil Nova Esperança**.
+  - Obter informações transparentes sobre os projetos sociais mantidos pela igreja, com destaque para a **Escola Cristã Nova Esperança**.
   - Informações seguras sobre como enviar ofertas e apoiar o ministério missionário em Luanda.
 - **Restrições Tecnológicas:** Navegação em conexões banda larga e desktops/tablets internacionais. Exige clareza institucional, credibilidade visual e links diretos para os relatórios e portais dedicados.
 
@@ -170,7 +170,7 @@ Para atender tanto à congregação local quanto a parceiros no exterior, os can
 
 | Projeto Vinculado | Repositório / Portal | Descrição da Relação Institucional |
 | :--- | :--- | :--- |
-| **Escola Infantil Nova Esperança** | `nova-esperanca-angola/projeto-social-escola` | Braço socioeducacional oficial mantido pela IMNE para atendimento integral de crianças de 2 a 5 anos, situada no mesmo bairro (Kifangondo). O site da igreja conterá banner de destaque e link direto para captação de padrinhos. |
+| **Escola Cristã Nova Esperança** | `nova-esperanca-angola/projeto-social-escola` | Escola comunitária mantida pela IMNE (da iniciação à 4ª classe, merenda diária), situada no mesmo bairro (Kifangondo) e publicada em https://social.imne.ao/. O site da igreja tem banner de destaque e link directo para apadrinhamento. |
 | **Observatório do Diagnóstico Educacional de Luanda** | `nova-esperanca-angola/diagnostico-educacional-luanda` | Pesquisa de indicadores oficiais (Banco Mundial / UNESCO) mantida pela equipe técnica da igreja para fundamentar projetos sociais comunitários. |
 
 ---

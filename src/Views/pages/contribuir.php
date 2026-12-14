@@ -2,6 +2,8 @@
 
 declare(strict_types=1);
 
+use Imne\Website\Support\WhatsApp;
+
 /**
  * Dízimos, ofertas e apoio missionário.
  * Só são exibidos canais com "verificado": true em docs/dados-institucionais.json (contribuicoes).
@@ -9,6 +11,7 @@ declare(strict_types=1);
  * @var \Imne\Website\Routing\Route $route
  * @var array<string, mixed> $dados
  * @var callable(string): string $e
+ * @var callable(string, array<string, mixed>): string $partial
  */
 $contribuicoes = $dados['contribuicoes'] ?? [];
 $canais = array_values(array_filter(
@@ -19,19 +22,17 @@ $multicaixa = array_values(array_filter($canais, static fn (array $c): bool => $
 $bancos = array_values(array_filter($canais, static fn (array $c): bool => $c['tipo'] === 'transferencia'));
 $titular = (string) ($contribuicoes['titular'] ?? '');
 $whatsapp = (string) ($contribuicoes['comprovativo_whatsapp'] ?? '+244 930 561 688');
-$whatsappUrl = 'https://wa.me/' . preg_replace('/\D+/', '', $whatsapp);
+$whatsappUrl = WhatsApp::link($whatsapp, 'Olá! Segue o comprovativo da minha contribuição para a Igreja Missionária Nova Esperança.');
 ?>
-<section aria-labelledby="titulo-contribuir" class="bg-branco">
-    <div class="container-site conteudo py-10 sm:py-14">
-        <p class="sobretitulo">Dízimos e ofertas</p>
-        <h1 id="titulo-contribuir" class="text-3xl sm:text-4xl"><?= $e($route->title) ?></h1>
-        <p class="max-w-prose text-lg text-tinta-600"><?= $e($route->description) ?></p>
-        <blockquote class="max-w-prose border-l-4 border-fogo-600 pl-4 text-tinta-600 italic">
-            «Cada um contribua segundo propôs no seu coração; não com tristeza, ou por necessidade; porque Deus ama ao que dá com alegria.»
-            <span class="mt-1 block text-sm font-semibold not-italic">2 Coríntios 9:7</span>
-        </blockquote>
-    </div>
-</section>
+<?= $partial('cabecalho-pagina', [
+    'id' => 'titulo-contribuir',
+    'sobretitulo' => 'Dízimos e ofertas',
+    'titulo' => $route->title,
+    'descricao' => $route->description,
+    'extra' => '<blockquote class="max-w-prose border-l-4 border-fogo-600 pl-4 text-tinta-600 italic">'
+        . '«Cada um contribua segundo propôs no seu coração; não com tristeza, ou por necessidade; porque Deus ama ao que dá com alegria.»'
+        . '<span class="mt-1 block text-sm font-semibold not-italic">2 Coríntios 9:7</span></blockquote>',
+]) ?>
 
 <section aria-labelledby="titulo-canais" class="container-site py-10 sm:py-14">
     <h2 id="titulo-canais" class="titulo-secao">Como contribuir</h2>

@@ -14,24 +14,14 @@ $mensagem = $dados['mensagem_pastoral'] ?? [];
 $projecto = $dados['projeto_missao_integral'] ?? [];
 $fotos = array_column($dados['galeria'] ?? [], null, 'slug');
 ?>
-<section aria-labelledby="titulo-sobre" class="bg-branco">
-    <div class="container-site grid items-center gap-8 py-10 sm:py-14 lg:grid-cols-2">
-        <div class="conteudo">
-            <p class="sobretitulo">Quem somos</p>
-            <h1 id="titulo-sobre" class="text-3xl sm:text-4xl"><?= $e($route->title) ?></h1>
-            <p class="max-w-prose text-lg text-tinta-600"><?= $e($route->description) ?></p>
-            <p>Associada à <?= $e((string) ($instituicao['afiliacao'] ?? 'Convenção Batista Nacional (CBN - Brasil)')) ?>. Pastor Titular: Pr. Salvador Adão.</p>
-        </div>
-        <?php if (isset($fotos['templo-sede-fachada'])): ?>
-            <?= $partial('foto', [
-                'foto' => $fotos['templo-sede-fachada'],
-                'prioridade' => true,
-                'sizes' => '(min-width: 1024px) 50vw, 100vw',
-                'comLegenda' => true,
-            ]) ?>
-        <?php endif; ?>
-    </div>
-</section>
+<?= $partial('cabecalho-pagina', [
+    'id' => 'titulo-sobre',
+    'sobretitulo' => 'Quem somos',
+    'titulo' => $route->title,
+    'descricao' => $route->description,
+    'paragrafos' => ['Associada à ' . (string) ($instituicao['afiliacao'] ?? 'Convenção Batista Nacional (CBN - Brasil)') . '. Pastor Titular: Pr. Salvador Adão.'],
+    'foto' => $fotos['templo-sede-fachada'] ?? null,
+]) ?>
 
 <section aria-labelledby="titulo-missao" class="container-site py-10 sm:py-14">
     <h2 id="titulo-missao" class="titulo-secao">Missão, visão e valores</h2>

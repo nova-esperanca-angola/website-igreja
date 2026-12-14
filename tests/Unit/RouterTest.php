@@ -52,7 +52,7 @@ final class RouterTest extends TestCase
             'sobre' => ['/sobre', 'Sobre a Igreja'],
             'cultos' => ['/cultos', 'Cultos e Horários'],
             'ministerios' => ['/ministerios', 'Ministérios'],
-            'escola-infantil' => ['/escola-infantil', 'Escola Infantil Nova Esperança'],
+            'escola-infantil' => ['/escola-infantil', 'Escola Cristã Nova Esperança'],
             'contribuir' => ['/contribuir', 'Contribuir'],
             'contato' => ['/contato', 'Contacto e Localização'],
         ];
